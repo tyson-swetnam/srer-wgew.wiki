@@ -26,12 +26,11 @@ We used an Intel dual core XEON E5 v3 2630 Supermicro Motherboard Full Tower wor
 
 ##### XEON Tower
 
-<img src="https://pods.iplantcollaborative.org/wiki/download/attachments/21135886/20151113_105730.jpg" width="400">
+<img src="https://pods.iplantcollaborative.org/wiki/download/attachments/21135886/20151113_105730.jpg" width="400"><img src="https://pods.iplantcollaborative.org/wiki/download/attachments/21135886/20151028_152754.jpg" width="400">
 
 ##### i7 Cube
 
-<img src="https://pods.iplantcollaborative.org/wiki/download/attachments/29001183/20161006_092233.jpg" width="400">
-<img src="https://pods.iplantcollaborative.org/wiki/download/attachments/29001183/20161006_092223.jpg" width="400">
+<img src="https://pods.iplantcollaborative.org/wiki/download/attachments/29001183/20161006_092233.jpg" width="400"><img src="https://pods.iplantcollaborative.org/wiki/download/attachments/29001183/20161006_092223.jpg" width="400">
 
 # GIS Software 
 
