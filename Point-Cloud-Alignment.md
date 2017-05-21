@@ -1,5 +1,3 @@
-## [Point Cloud Alignment](http://www.cloudcompare.org/doc/wiki/index.php?title=Alignment_and_Registration)
-
 For easier point cloud viewing and editing a GPU video card is strongly encouraged.
 
 The different point cloud datasets were initially in different [datums and projections](https://github.com/tyson-swetnam/lidar_sfm_data_fusion/blob/master/cloudcompare/Point_Cloud_Alignment.md#aerial-lidar). 
@@ -157,7 +155,7 @@ PDAL uses .json files for executing pipelines.
 
 [filters.mad](https://www.pdal.io/stages/filters.mad.html)
 
-# Alignment and Registration
+## Point Cloud Alignment
 
 [CloudCompare Wiki Alignment and Registration](http://www.cloudcompare.org/doc/wiki/index.php?title=Alignment_and_Registration)
 
