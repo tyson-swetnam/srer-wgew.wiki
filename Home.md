@@ -2,14 +2,6 @@
 
 This repository contains quickstart tutorials, brief explanations, and code addendums to [Swetnam et al. (2018)]() in Frontiers in Plant Science: Optical approaches to remote sensing special issue The data not available on national data repositories are linked to [CyVerse DataCommons](http://datacommons.cyverse.org/).
 
-|Metadata Table List|
-|-------------------|
-|[Cameras and lenses](https://github.com/tyson-swetnam/lidar_sfm_data_fusion/wiki/Equipment)| 
-|[small Unmanned Aerial Systems (sUAS) platforms](https://github.com/tyson-swetnam/lidar_sfm_data_fusion/tree/master/sfm#suas-sfm)|
-|[Aerial lidar point clouds](https://github.com/tyson-swetnam/lidar_sfm_data_fusion/blob/master/cloudcompare/Point_Cloud_Alignment.md#aerial-lidar)|
-|[Terrestrial lidar point clouds](https://github.com/tyson-swetnam/lidar_sfm_data_fusion/blob/master/cloudcompare/Point_Cloud_Alignment.md#terrestrial-laser-scanning)|
-|[sUAS structure from motion (sfm) point clouds](https://github.com/tyson-swetnam/lidar_sfm_data_fusion/blob/master/cloudcompare/Point_Cloud_Alignment.md#suas-sfm)|
-|[Handheld sfm point clouds]()|
 
 # Hardware
 
