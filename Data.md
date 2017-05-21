@@ -1,6 +1,8 @@
 ### Input and example data
 
-*In order to complete this tutorial you will need to have the following inputs prepared*
+All data used in [Swetnam et al. (2018)]() are available online.
+
+Data are shared through national, canonical repositories like [OpenTopography.org](http://opentopography.org/) and [USGS National Map](https://viewer.nationalmap.gov/basic/), and the CyVerse DataStore.
 
 |Input File(s)|Format|Preparation/Notes|URL|Additional Links|
 |-------------|------|-----------------|---|----------------|
