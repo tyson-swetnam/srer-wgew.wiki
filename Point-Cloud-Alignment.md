@@ -56,11 +56,12 @@ fence posts, or woody snags and stumps were used.
 
 ### Aerial lidar
 
-|Location|Date|Projection|ESPG|RMSE_z [cm]|RMSE_h [cm]|GCP|GCP RMSE [cm]|PPSM (p/m^2)|
-|--------|----|----------|----|-----------|-----------|---|-------------|------------|
-|Kendall Grassland|9/20/2015|WGS84 UTM Zone 12N|32612|&plusmn;0.096|&plusmn;1.0|||8-16|
-|Lucky Hills Shrubland|9/20/2015|WGS84 UTM Zone 12N|32612|&plusmn;0.096|&plusmn;1.0|||8-16|
-|Santa Rita Experimental Range|4/20/2011|Arizona Central State Plane (Int. Feet)|2868|&plusmn;0.264|&plusmn;1.0|||8-12|
+The density of the aerial lidar was on average between 8 to 16 points per meter square (ppsm).
+|Location|Date|Projection|ESPG|RMSE_z [cm]|RMSE_h [cm]|
+|--------|----|----------|----|-----------|-----------|
+|Kendall Grassland|9/20/2015|WGS84 UTM Zone 12N|32612|&plusmn;0.096|&plusmn;1.0|
+|Lucky Hills Shrubland|9/20/2015|WGS84 UTM Zone 12N|32612|&plusmn;0.096|&plusmn;1.0|
+|Santa Rita Experimental Range|4/20/2011|Arizona Central State Plane (Int. Feet)|2868|&plusmn;0.264|&plusmn;1.0|
 
 ### SfM
 
