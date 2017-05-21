@@ -1,8 +1,8 @@
 For easier point cloud viewing and editing a GPU video card is strongly encouraged.
 
-The different point cloud datasets were initially in different [datums and projections](https://github.com/tyson-swetnam/lidar_sfm_data_fusion/wiki/sfm#suas-sfm). 
-When these data are loaded for the first time together in CloudCompare the differences in their horizontal and vertical positions are obvious. 
-To align datasets that are offset we used the interactive [Rotation/Translation tool](http://www.cloudcompare.org/doc/wiki/index.php?title=Interactive_Transformation_Tool).
+The point cloud data were initially in different [datums and projections](https://github.com/tyson-swetnam/lidar_sfm_data_fusion/wiki/sfm#suas-sfm), depending on the vendor and delivery specification.
+ 
+When these data are loaded for the first time together in CloudCompare the differences in their horizontal and vertical positions are obvious. To align datasets that are rotationally offset we used the interactive [Rotation/Translation tool](http://www.cloudcompare.org/doc/wiki/index.php?title=Interactive_Transformation_Tool).
 
 We did not modify the scale of the point clouds  from the TLS, ALS, or sUAS SfM w/ GPS.
 We did modify the scale of sUAS and handheld SfM generated from the a6000 and DJI Osmos, which did not have geo-location data from the field tagged to the image EXIFs.
