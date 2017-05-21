@@ -1,3 +1,4 @@
+![](https://pods.iplantcollaborative.org/wiki/download/attachments/21139012/20151008_121521.jpg)
 # Background
 
 This repository contains quickstart tutorials, brief explanations, and code addendums to [Swetnam et al. (2018)]() in Frontiers in Plant Science: Optical approaches to remote sensing special issue The data not available on national data repositories are linked to [CyVerse DataCommons](http://datacommons.cyverse.org/).
@@ -20,6 +21,14 @@ We used [iRODS iCommands](https://pods.iplantcollaborative.org/wiki/display/DS/S
 The University of Arizona's High Performance Computer with GPU, called *El Gato*, was used to run structure from motion modelling in [Agisoft Photoscan](http://www.agisoft.com/) in a distributed interface (master + worker nodes). 
 
 ## Desktop Workstations
+##### XEON Tower
+
+<img src="https://pods.iplantcollaborative.org/wiki/download/attachments/21135886/20151113_105730.jpg" width="400">
+
+##### i7 Cube
+
+<img src="https://pods.iplantcollaborative.org/wiki/download/attachments/29001183/20161006_092233.jpg" width="400">
+<img src="https://pods.iplantcollaborative.org/wiki/download/attachments/29001183/20161006_092223.jpg" width="400">
 
 We used an Intel dual core XEON E5 v3 2630 Supermicro Motherboard Full Tower workstation with 256GB RAM and two NVIDIA 1080GTX GPUs running Microsoft Windows 10. We also used an Intel i7 6900k micro ATX cube with 128 GB RAM and two NVIDIA 1080GTX GPUs running Ubuntu 16.04.
 
