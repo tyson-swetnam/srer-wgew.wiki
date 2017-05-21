@@ -102,12 +102,13 @@ $ sudo chown ${USER}:${USER} ebee_utm.las
 ```
 
 The 
-|sUAS|Location|Date|Projection|ESPG|RMSE_z [cm]|RMSE_h [cm]|GCP|GCP RMSE [cm]|PPSM (p/m^2)|
-|----|--------|----|----------|----|-----------|-----------|---|-------------|------------|
-|ebee|Kendall Grassland|9/20/2015|WGS84|4326|&plusmn;0.096|&plusmn;1.0|||8-16|
-|ebee|Lucky Hills Shrubland|9/20/2015|WGS84|4326|&plusmn;0.096|&plusmn;1.0|||8-16|
+
+|sUAS|Location|Date|Projection|ESPG|RMSE_z [cm]|RMSE_h [cm]|
+|----|--------|----|----------|----|-----------|-----------|
+|ebee|Kendall Grassland|9/20/2015|WGS84|4326|&plusmn;0.096|&plusmn;1.0|
+|ebee|Lucky Hills Shrubland|9/20/2015|WGS84|4326|&plusmn;0.096|&plusmn;1.0|
 |Phantom4|SRER|8/24/2016|WGS84 UTM Zone 12N|32612|&plusmn; |&plusmn; |
-|Firefly6|SRER|6/28/2016|N/A|N/A|&plusmn; |&plusmn; |||1000-25,000|
+|Firefly6|SRER|6/28/2016|N/A|N/A|&plusmn; |&plusmn; |
 
 ### Terrestrial laser scanning
 
@@ -117,13 +118,13 @@ Point Cloud density ranged from ~10 ppsm at points far from the scan locations t
 
 The TLS sites on the WGEW used GCPs which were located using TotalStation and back azimuth measurement from USGS benchmarks.
 
-|Location|Date|Projection|ESPG|RMSE_z [cm]|RMSE_h [cm]|GCP|GCP RMSE [cm]|
-|--------|----|----------|----|-----------|-----------|---|-------------|
-|Lucky Hills Shrubland|10/1/2015|WGS84 UTM Zone 12N|26912|&plusmn;1|&plusmn;2|TotalStation|
-|Kendall Grassland|9/24/2015|WGS84 UTM Zone 12N|26912|&plusmn;1|&plusmn;2|TotalStation|
-|Kendall Grassland|10/9/2015|WGS84 UTM Zone 12N|26912|&plusmn;1|&plusmn;2|TotalStation|
-|Santa Rita Woodland|8/25/2016|WGS84 UTM Zone 12N|26912|&plusmn;1|&plusmn;2|dGPS|
-|Santa Rita Woodland|9/30/2016|WGS84 UTM Zone 12N|26912|&plusmn;1|&plusmn;2|dGPS|
+|Location|Date|Projection|ESPG|RMSE_z [cm]|RMSE_h [cm]|
+|--------|----|----------|----|-----------|-----------|
+|Lucky Hills Shrubland|10/1/2015|WGS84 UTM Zone 12N|26912|&plusmn;1|&plusmn;2|
+|Kendall Grassland|9/24/2015|WGS84 UTM Zone 12N|26912|&plusmn;1|&plusmn;2|
+|Kendall Grassland|10/9/2015|WGS84 UTM Zone 12N|26912|&plusmn;1|&plusmn;2|
+|Santa Rita Woodland|8/25/2016|WGS84 UTM Zone 12N|26912|&plusmn;1|&plusmn;2|
+|Santa Rita Woodland|9/30/2016|WGS84 UTM Zone 12N|26912|&plusmn;1|&plusmn;2|
 
 ### GPS and IMU integrations
 
@@ -131,8 +132,8 @@ Lidar from moving platforms requires an integrated GNSS/IMU (Global Navigation S
 
 The sUAS use small relatively cheap GNSS units, such as the [ublox](https://www.u-blox.com/en/product/neo-m8-series) and standard [DJI](https://www.dji.com/phantom-4/info)
 
-|sUAS|GPS|Satellite systems|GPS uncertainty (z)|GPS uncertainty (h)|Obs uncertainty (z)|Obs uncertainty (h)| 
-|----|---|-----------------|-------------------|-------------------|-------------------|-------------------|
+|sUAS|GPS|Satellite systems|GPS (&plusmnz)|GPS (&plusmnh)|Obs (&plusmnz)|Obs (&plusmnh)| 
+|----|---|-----------------|--------|--------|--------|--------|
 |Firefly6|[ublox NEO-M8N](https://www.u-blox.com/sites/default/files/NEO-M8_DataSheet_(UBX-13003366).pdf)| GPS/GLONASS| ±3.0 m | ±2.0 m |NA|NA|
 |DJI Phantom4||GPS/GLONASS|&plusmn;0.5 m |&plusmn;1.5 m|&plusmn;0.1 m|&plusmn;0.3 m|
 |DJI Phantom3||GPS/GLONASS|&plusmn;0.5 m |&plusmn;1.5 m|&plusmn;0.1 m|&plusmn;0.3 m|
