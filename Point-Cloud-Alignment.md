@@ -64,12 +64,9 @@ fence posts, or woody snags and stumps were used.
 
 ### SfM
 
-The eBee used onboard GPS for positioning the point cloud; 
-without ground control the output cloud was over 30 meters 
-lower than the ALS or TLS lidar point clouds.
+The eBee used onboard GPS for positioning the point cloud; without ground control the output cloud was over 30 meters lower than the ALS or TLS lidar point clouds.
 
-eBee GPS used WGS84 in Latitude and Longitude, while the other 
-datasets use UTM. To change I used a PDAL pipeline reproject.json:
+eBee projections were WGS84 in Latitude and Longitude, while the other datasets use UTM. To change I used a PDAL pipeline reproject.json:
 
 ```
 $ docker run -v ${PWD}:/data pdal/pdal:1.5 pdal pipeline /data/reprojection.json
@@ -102,24 +99,29 @@ $ sudo chown ${USER}:${USER} ebee_utm.las
 }
 ```
 
-
+The 
 |sUAS|Location|Date|Projection|ESPG|RMSE_z [cm]|RMSE_h [cm]|GCP|GCP RMSE [cm]|PPSM (p/m^2)|
 |----|--------|----|----------|----|-----------|-----------|---|-------------|------------|
 |ebee|Kendall Grassland|9/20/2015|WGS84|4326|&plusmn;0.096|&plusmn;1.0|||8-16|
 |ebee|Lucky Hills Shrubland|9/20/2015|WGS84|4326|&plusmn;0.096|&plusmn;1.0|||8-16|
-|Phantom4|SRER|8/24/2016|WGS84 UTM Zone 12N|32612|
-|Firefly6|SRER|6/28/2016|N/A|N/A|
+|Phantom4|SRER|8/24/2016|WGS84 UTM Zone 12N|32612|&plusmn; |&plusmn; |
+|Firefly6|SRER|6/28/2016|N/A|N/A|&plusmn; |&plusmn; |||1000-25,000|
 
 ### Terrestrial laser scanning
+
 The TLS models were georeferenced in [Riegl RiScan software](http://www.riegl.com/products/software-packages/)
 
-|Location|Date|Projection|ESPG|RMSE_z [cm]|RMSE_h [cm]|GCP|GCP RMSE [cm]|PPSM (p/m^2)|
-|--------|----|----------|----|-----------|-----------|---|-------------|------------|
-|Lucky Hills|?|WGS84 UTM Zone 12N|26912|&plusmn;1|&plusmn;2|TotalStation|??|
-|Kendall Grassland|9/24/2015|WGS84 UTM Zone 12N|26912|&plusmn;1|&plusmn;2|TotalStation|??|
-|Kendall Grassland|10/9/2015|WGS84 UTM Zone 12N|26912|&plusmn;1|&plusmn;2|TotalStation|??|
-|Santa Rita Woodland|8/25/2016|WGS84 UTM Zone 12N|26912|&plusmn;1|&plusmn;2|dGPS|??|
-|Santa Rita Woodland|9/30/2016|WGS84 UTM Zone 12N|26912|&plusmn;1|&plusmn;2|dGPS|??|
+Point Cloud density ranged from ~10 ppsm at points far from the scan locations to over 5,000 ppsm in areas between scan set ups.
+
+The TLS sites on the WGEW used GCPs which were located using TotalStation and back azimuth measurement from USGS benchmarks.
+
+|Location|Date|Projection|ESPG|RMSE_z [cm]|RMSE_h [cm]|GCP|GCP RMSE [cm]|
+|--------|----|----------|----|-----------|-----------|---|-------------|
+|Lucky Hills Shrubland|10/1/2015|WGS84 UTM Zone 12N|26912|&plusmn;1|&plusmn;2|TotalStation|
+|Kendall Grassland|9/24/2015|WGS84 UTM Zone 12N|26912|&plusmn;1|&plusmn;2|TotalStation|
+|Kendall Grassland|10/9/2015|WGS84 UTM Zone 12N|26912|&plusmn;1|&plusmn;2|TotalStation|
+|Santa Rita Woodland|8/25/2016|WGS84 UTM Zone 12N|26912|&plusmn;1|&plusmn;2|dGPS|
+|Santa Rita Woodland|9/30/2016|WGS84 UTM Zone 12N|26912|&plusmn;1|&plusmn;2|dGPS|
 
 ### GPS and IMU integrations
 
