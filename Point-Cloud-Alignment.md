@@ -132,7 +132,7 @@ Lidar from moving platforms requires an integrated GNSS/IMU (Global Navigation S
 
 The sUAS use small relatively cheap GNSS units, such as the [ublox](https://www.u-blox.com/en/product/neo-m8-series) and standard [DJI](https://www.dji.com/phantom-4/info)
 
-|sUAS|GPS|Satellite systems|GPS (&plusmnz)|GPS (&plusmnh)|Obs (&plusmnz)|Obs (&plusmnh)| 
+|sUAS|GPS|Satellite systems|GPS (&plusmn;z)|GPS (&plusmn;h)|Obs (&plusmn;z)|Obs (&plusmn;h)| 
 |----|---|-----------------|--------|--------|--------|--------|
 |Firefly6|[ublox NEO-M8N](https://www.u-blox.com/sites/default/files/NEO-M8_DataSheet_(UBX-13003366).pdf)| GPS/GLONASS| ±3.0 m | ±2.0 m |NA|NA|
 |DJI Phantom4||GPS/GLONASS|&plusmn;0.5 m |&plusmn;1.5 m|&plusmn;0.1 m|&plusmn;0.3 m|
