@@ -57,6 +57,7 @@ fence posts, or woody snags and stumps were used.
 ### Aerial lidar
 
 The density of the aerial lidar was on average between 8 to 16 points per meter square (ppsm).
+
 |Location|Date|Projection|ESPG|RMSE_z [cm]|RMSE_h [cm]|
 |--------|----|----------|----|-----------|-----------|
 |Kendall Grassland|9/20/2015|WGS84 UTM Zone 12N|32612|&plusmn;0.096|&plusmn;1.0|
