@@ -1,24 +1,11 @@
 ![](https://pods.iplantcollaborative.org/wiki/download/attachments/21139012/20151008_121521.jpg)
 # Background
 
-This repository contains quickstart tutorials, brief explanations, and code addendums to [Swetnam et al. (2018)]() in Frontiers in Plant Science: Optical approaches to remote sensing special issue The data not available on national data repositories are linked to [CyVerse DataCommons](http://datacommons.cyverse.org/).
-
+This repository contains quickstart tutorials, links to data and metadata, and object oriented code used in [Swetnam et al. (2018)]() in Frontiers in Plant Science: Optical approaches to remote sensing special issue.
 
 # Hardware
 
-## [Jetstream](https://github.com/tyson-swetnam/lidar_sfm_data_fusion/tree/master/jetstream)
-
-[Jetstream Quickstart](https://github.com/tyson-swetnam/lidar_sfm_data_fusion/tree/master/jetstream)
-
-These repository scripts were run on [Jetstream](https://jetstream-cloud.org/) cloud resources with different [base images](https://use.jetstream-cloud.org/application/images/54) and [custom images](https://use.jetstream-cloud.org/application/images/330) using a combination of Docker containers and stand alone software compiled from source.
-
-For software which are also built in [Docker](https://www.docker.com/), I installed Docker CE on the base `Ubuntu 14.04 Development` image provided by Jetstream, [image here](https://use.jetstream-cloud.org/application/images/359). New instances could be launched from image with Docker preinstalled using the `docker pull` command.
-
-We used [iRODS iCommands](https://pods.iplantcollaborative.org/wiki/display/DS/Setting+Up+iCommands) to move our data from our local machines onto the CyVerse Data Store, and then onto the Jetstream VMs. We also used [Drive](https://github.com/odeke-em/drive) a command line interface for `drive.google.com` to move archived imagery data from the sUAS onto the CyVerse DataStore and VMs. 
-
-## [University of Arizona HPC](https://github.com/tyson-swetnam/lidar_sfm_data_fusion/tree/master/uahpc)
-
-The University of Arizona's High Performance Computer with GPU, called *El Gato*, was used to run structure from motion modelling in [Agisoft Photoscan](http://www.agisoft.com/) in a distributed interface (master + worker nodes). 
+These repository scripts were run on local workstations and on [Jetstream](https://jetstream-cloud.org/) cloud resources. 
 
 ## Desktop Workstations
 
@@ -32,7 +19,21 @@ We used an Intel dual core XEON E5 v3 2630 Supermicro Motherboard Full Tower wor
 
 <img src="https://pods.iplantcollaborative.org/wiki/download/attachments/29001183/20161006_092233.jpg" width="400"><img src="https://pods.iplantcollaborative.org/wiki/download/attachments/29001183/20161006_092223.jpg" width="400">
 
-# GIS Software 
+## Jetstream Cloud
+
+[Jetstream Quickstart](https://github.com/tyson-swetnam/lidar_sfm_data_fusion/tree/master/jetstream)
+
+For Jetstream different [base images](https://use.jetstream-cloud.org/application/images/54) and [custom images](https://use.jetstream-cloud.org/application/images/330) using a combination of Docker containers and stand alone software compiled from source were used.
+
+For analysis software built in [Docker](https://www.docker.com/), I installed Docker CE on the base `Ubuntu 14.04 Development` image provided by Jetstream, [image here](https://use.jetstream-cloud.org/application/images/359). New instances can be launched using the `docker pull` command in a terminal.
+
+We used [iRODS iCommands](https://pods.iplantcollaborative.org/wiki/display/DS/Setting+Up+iCommands) to move our data from our local machines onto the CyVerse Data Store, and then onto the Jetstream VMs. We also used [Drive](https://github.com/odeke-em/drive) a command line interface for `drive.google.com` to move archived imagery data from the sUAS onto the CyVerse DataStore and VMs. 
+
+## [University of Arizona HPC](https://github.com/tyson-swetnam/lidar_sfm_data_fusion/tree/master/uahpc)
+
+The University of Arizona's High Performance Computer with GPU, called *El Gato*, was used to run structure from motion modelling in [Agisoft Photoscan](http://www.agisoft.com/) in a distributed interface (master + worker nodes). 
+
+# Software
 
 ## Docker containers
 
