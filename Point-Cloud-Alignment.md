@@ -43,8 +43,13 @@ from USGS benchmarks and back azimuth measured from a TotalStation.
 
 At the SRER woodland site GCPs were placed throughout the survey area 
 using rebar stakes. For the SfM 20cm black and white circular targets
-were placed over the center of each pin. Pins were later geolocated using
+were placed over the center of each pin. Pins were later geo-located using
 a Trimble RTK-GPS.
+
+|Location|# GCPs|RMSE h| RMSE z|
+|SRER|13 per plot|5 - 7 mm|6 - 16 mm|
+|Kendall Grassland|5| | |
+|Lucky Hills|7| | |
 
 The terrestrial SfM from the Sony a6000 and DJI Osmo did not use any 
 onboard GPS. 
