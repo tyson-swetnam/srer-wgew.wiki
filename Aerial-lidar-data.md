@@ -1,17 +1,13 @@
 # Aerial Lidar data 
 
+### Projection and instrument uncertainty
+
+The values provided below are mostly from the vendor reports which used known surfaces (e.g. runways) and ground control surveys to establish uncertainty. In the case of the sUAS Velodyne 32, [Sankey et. al. (2017)](http://onlinelibrary.wiley.com/doi/10.1002/rse2.44/full) reported the RMSE for the instrument over WGEW.
+
 |Location|Vendor Lidar Report|Ground Survey Report|
 |--------|-------------------|--------------------|
 |Santa Rita| [Sanborn lidar campaign 2011](http://de.cyverse.org/dl/d/43928A39-979D-4136-B112-06BAC7D0DE70/PAG2011_LidarCampaign_ReportofSurvey_2_17_12.pdf)|[Pima County 2012 Vertical Accuracy Report](http://de.cyverse.org/dl/d/A539EFFA-C8CD-4704-A751-1DD9F48E6160/PAG2011_LidarVerticalAccuracy_Report.pdf)|
 |Walnut Gulch|[Woolpert lidar campaign 2016](http://de.cyverse.org/dl/d/0F745E76-68B1-4ECF-BA49-9C281C3D8125/ARS-USDA_AZ_WALNUT_GULCH_QL1_LIDAR_REPORT.pdf)|[Woolpert 2015 Vertical Accuracy Report](http://de.cyverse.org/dl/d/E6FF1C67-6763-48CB-B647-7784D033DF84/ARS-USDA-AZ-WALNUT-GULCH-QL1-LIDAR_SURVEY_REPORT_12-3-2015.pdf)|
-
-The SRER lidar data, as delivered, were in an alternate projection (Arizona State Plane Central International Feet) to the TLS and SfM point clouds. They also contain vertical high point outliers - identified by the vendor as 'class 6' in the LAS specification.
-
-The 2015 WGEW lidar contained outliers which needed to be filtered. The WGEW data are in LAS 1.4 which uses different file structure and requires updated software for reading.
-
-### Projection and instrument uncertainty
-
-The values provided below are mostly from the vendor reports which used known surfaces (e.g. runways) and ground control surveys to establish uncertainty. In the case of the sUAS Velodyne 32, [Sankey et. al. (2017)](http://onlinelibrary.wiley.com/doi/10.1002/rse2.44/full) reported the RMSE for the instrument over WGEW.
 
 ##### Table: aerial lidar details and instrument uncertainty (GPS + IMU).  
 
