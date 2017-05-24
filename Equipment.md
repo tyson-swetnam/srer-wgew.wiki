@@ -1,12 +1,4 @@
-# Hardware
-
-We used an Intel dual core XEON E5 v3 2630 Supermicro workstation with 256GB RAM and 
-two NVIDIA 1080GTX GPUs running Microsoft Windows 10.
-We also used an Intel i7 6900k micro ATX with 128 GB RAM and two NVIDIA 1080GTX GPUs 
-running Ubuntu 16.04.
-
-For the largest sfm model creation (>500 images) chunking of individual flights was used to 
-keep the RAM use beneath the available amount. 
+# Cameras
 
 ## Digital Camera Specifications
 |Camera|[Sony a6000 w/ Zeiss Sonar \*T 35mm](http://www.sony.com/electronics/interchangeable-lens-cameras/ilce-6000-body-kit)|[DJI Phantom-3](http://www.dji.com/phantom-3-pro/info)|[DJI Phantom-4](http://www.dji.com/phantom-4/info)|[DJI Zenmuse x3](http://www.dji.com/zenmuse-x3/info)|[DJI Zenmuse x5](http://www.dji.com/zenmuse-x5/info)|
