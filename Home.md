@@ -4,7 +4,7 @@
 This repository contains quickstart tutorials, links to data and metadata, and object oriented code used in [Swetnam et al. (2018)]() in Frontiers in Plant Science: Optical approaches to remote sensing special issue.
 
 # Hardware
-<img src="https://www.tacc.utexas.edu/image/journal/article?img_id=1337469&t=1469547832564" width="400">
+[<img src="https://www.tacc.utexas.edu/image/journal/article?img_id=1337469&t=1469547832564" width="400">](https://jetstream-cloud.org/)
 
 The NSF XSEDE [Jetstream](https://jetstream-cloud.org/) Cloud was used to produce and analyze point clouds. 
 
