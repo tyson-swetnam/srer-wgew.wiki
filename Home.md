@@ -4,6 +4,19 @@
 This repository contains quickstart tutorials, links to data and metadata, and object oriented code used in [Swetnam et al. (2018)]() in Frontiers in Plant Science: Optical approaches to remote sensing special issue.
 
 # Hardware
+
+## Small Unmanned Aerial Systems (sUAS)
+
+### eBee and ServiceDrone Octocopter
+[![WGEW sUAS](https://i.ytimg.com/vi/YpNIWaFXQs4/maxresdefault.jpg)](https://www.youtube.com/watch?v=YpNIWaFXQs4
+ "eBee and Octocopter")
+
+### DJI Phantom 4
+[![Phantom 4 sUAS SfM](https://i.ytimg.com/vi/IklFgsnGG0c/maxresdefault.jpg)](https://www.youtube.com/watch?v=IklFgsnGG0c "Phantom 4 sUAS SfM")
+
+### BirdsEyeView Firefly6
+[![Firefly6 sUAS SfM](https://i.ytimg.com/vi/c1_yFK5jYC8/maxresdefault.jpg)](https://youtu.be/c1_yFK5jYC8 "Firefly6 sUAS SfM")
+
 ## Desktop Workstations
 
 We used an Intel dual core XEON E5 v3 2630 Supermicro Motherboard Full Tower workstation with 256GB RAM and two NVIDIA 1080GTX GPUs running Microsoft Windows 10. We also used an Intel i7 6900k micro ATX cube with 128 GB RAM and two NVIDIA 1080GTX GPUs running Ubuntu 16.04.
