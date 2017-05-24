@@ -11,12 +11,12 @@ The values provided below are mostly from the vendor reports which used known su
 
 ##### Table: aerial lidar details and instrument uncertainty (GPS + IMU).  
 
-|Location|Date|LAS version|Projection|ESPG|RMSE_z [cm]|RMSE_h [cm]|PPSM (p/m^2)|
-|--------|----|-----------|----------|----|-----------|-----------|------------|
-|[WGEW](https://github.com/tyson-swetnam/lidar_sfm_data_fusion/blob/master/lidar/wgew_2015_lidar_ftp.txt)|9/16-18/2015|1.4|WGS84 UTM Zone 12N|26912|&plusmn;9.6|&plusmn;100|8 - 12|
-|[SRER](https://github.com/tyson-swetnam/lidar_sfm_data_fusion/blob/master/lidar/srer_2011_lidar_ftp.txt)|4/10/2011|1.2|NAD83 State Plane HARN Arizona Central, NAVD88|2223|&plusmn;6.4|&plusmn;100|8 - 13|
-|[Lucky Hills Velodyne 32]()|10/8/2015|1.2|WGS84 UTM Zone 12N|26912|&plusmn;169|&plusmn;|37|
-|[Kendall Grassland Velodyne 32]()|10/8/2015|1.2|WGS84 UTM Zone 12N|26912|&plusmn;89|&plusmn;|35|
+|Location|Date|LAS version|Projection|ESPG|RMSE_z [cm]|RMSE_h [cm]|mean PPSM (p/m^2)|max PPSM|
+|--------|----|-----------|----------|----|-----------|-----------|-----------------|--------|
+|[WGEW](https://github.com/tyson-swetnam/lidar_sfm_data_fusion/blob/master/lidar/wgew_2015_lidar_ftp.txt)|9/16-18/2015|1.4|WGS84 UTM Zone 12N|26912|&plusmn;9.6|&plusmn;100|8 - 12|34|
+|[SRER](https://github.com/tyson-swetnam/lidar_sfm_data_fusion/blob/master/lidar/srer_2011_lidar_ftp.txt)|4/10/2011|1.2|NAD83 State Plane HARN Arizona Central, NAVD88|2223|&plusmn;6.4|&plusmn;100|8 - 13|25|
+|[Lucky Hills Velodyne 32]()|10/8/2015|1.2|WGS84 UTM Zone 12N|26912|&plusmn;169|&plusmn;55|37|104|
+|[Kendall Grassland Velodyne 32]()|10/8/2015|1.2|WGS84 UTM Zone 12N|26912|&plusmn;89|&plusmn;55|35|115|
 
 # Terrestrial laser scanning
 
@@ -27,7 +27,7 @@ TLS point cloud density ranged widely from <10 ppsm in areas far from the scanne
 The TLS sites on the WGEW used GCPs which were located using TotalStation and back azimuth measurement from USGS benchmarks.
 
 |Location|Date|Projection|ESPG|RMSE_z [cm]|RMSE_h [cm]|
-|--------|----|----------|----|-----------|-----------|----|
+|--------|----|----------|----|-----------|-----------|
 |Lucky Hills Shrubland|10/1/2015|WGS84 UTM Zone 12N|26912|&plusmn;1|&plusmn;2|
 |Kendall Grassland|9/24/2015|WGS84 UTM Zone 12N|26912|&plusmn;1|&plusmn;2|
 |Kendall Grassland|10/9/2015|WGS84 UTM Zone 12N|26912|&plusmn;1|&plusmn;2|
