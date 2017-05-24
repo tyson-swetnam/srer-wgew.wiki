@@ -1,5 +1,12 @@
 # Structure from Motion
 
+|sUAS|Location|Date|Projection|ESPG|RMSE_z [cm]|RMSE_h [cm]|
+|----|--------|----|----------|----|-----------|-----------|
+|ebee|Kendall Grassland|9/20/2015|WGS84|4326|&plusmn;0.096|&plusmn;1.0|
+|ebee|Lucky Hills Shrubland|9/20/2015|WGS84|4326|&plusmn;0.096|&plusmn;1.0|
+|Phantom4|SRER|8/24/2016|WGS84 UTM Zone 12N|32612|&plusmn; |&plusmn; |
+|Firefly6|SRER|6/28/2016|N/A|N/A|&plusmn; |&plusmn; |
+
 ### sUAS sfm 
 
 SRER sUAS models were georeferenced based on the GCPs established with the [Leica dGPS]()
