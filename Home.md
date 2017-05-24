@@ -15,9 +15,13 @@ This repository contains quickstart tutorials, links to data and metadata, and o
 [![Phantom 4 sUAS SfM](https://i.ytimg.com/vi/IklFgsnGG0c/maxresdefault.jpg)](https://www.youtube.com/watch?v=IklFgsnGG0c "Phantom 4 sUAS SfM")
 
 ### BirdsEyeView Firefly6
+#### SfM First attempt
 [![Firefly6 sUAS SfM 1](https://i.ytimg.com/vi/c1_yFK5jYC8/maxresdefault.jpg)](https://youtu.be/c1_yFK5jYC8 "Firefly6 sUAS SfM 1")
+#### SfM First attempt tighter zoom
+[![Firefly6 sUAS SfM 2](https://i.ytimg.com/vi/c1_yFK5jYC8/maxresdefault.jpg)](https://youtu.be/1aK9BHkO3TA "Firefly6 sUAS SfM 2")
 
-[![Firefly6 sUAS SfM 2](https://i.ytimg.com/vi/1aK9BHkO3TA/hqdefault.jpg)](https://youtu.be/1aK9BHkO3TA "Firefly6 sUAS SfM 2")
+## Handheld Cameras
+[![DJI Osmo](https://i.ytimg.com/vi/GYWDRolTg2A/maxresdefault.jpg)](https://youtu.be/GYWDRolTg2A "DJI Osmo")
 
 ## Desktop Workstations
 
