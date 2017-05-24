@@ -4,10 +4,6 @@
 This repository contains quickstart tutorials, links to data and metadata, and object oriented code used in [Swetnam et al. (2018)]() in Frontiers in Plant Science: Optical approaches to remote sensing special issue.
 
 # Hardware
-[<img src="https://www.tacc.utexas.edu/image/journal/article?img_id=1337469&t=1469547832564" width="400">](https://jetstream-cloud.org/)
-
-The NSF XSEDE [Jetstream](https://jetstream-cloud.org/) Cloud was used to produce and analyze point clouds. 
-
 ## Desktop Workstations
 
 We used an Intel dual core XEON E5 v3 2630 Supermicro Motherboard Full Tower workstation with 256GB RAM and two NVIDIA 1080GTX GPUs running Microsoft Windows 10. We also used an Intel i7 6900k micro ATX cube with 128 GB RAM and two NVIDIA 1080GTX GPUs running Ubuntu 16.04.
@@ -21,6 +17,10 @@ We used an Intel dual core XEON E5 v3 2630 Supermicro Motherboard Full Tower wor
 <img src="https://pods.iplantcollaborative.org/wiki/download/attachments/29001183/20161006_092233.jpg" width="400"><img src="https://pods.iplantcollaborative.org/wiki/download/attachments/29001183/20161006_092223.jpg" width="400">
 
 ## Jetstream Cloud
+
+[<img src="https://www.tacc.utexas.edu/image/journal/article?img_id=1337469&t=1469547832564" width="400">](https://jetstream-cloud.org/)
+
+The [NSF XSEDE](https://portal.xsede.org/my-xsede#/guest) Jetstream Cloud was used to produce and analyze point clouds. 
 
 [Jetstream Quickstart](https://github.com/tyson-swetnam/lidar_sfm_data_fusion/tree/master/jetstream)
 
