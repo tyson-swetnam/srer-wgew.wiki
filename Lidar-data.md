@@ -17,3 +17,19 @@ The values provided below are mostly from the vendor reports which used known su
 |[SRER](https://github.com/tyson-swetnam/lidar_sfm_data_fusion/blob/master/lidar/srer_2011_lidar_ftp.txt)|4/10/2011|1.2|NAD83 State Plane HARN Arizona Central, NAVD88|2223|&plusmn;6.4|&plusmn;100|8 - 13|
 |[Lucky Hills Velodyne 32]()|10/8/2015|1.2|WGS84 UTM Zone 12N|26912|&plusmn;169|&plusmn;|37|
 |[Kendall Grassland Velodyne 32]()|10/8/2015|1.2|WGS84 UTM Zone 12N|26912|&plusmn;89|&plusmn;|35|
+
+# Terrestrial laser scanning
+
+The TLS models were georeferenced in [Riegl RiScan software](http://www.riegl.com/products/software-packages/)
+
+Point Cloud density ranged from ~10 ppsm at points far from the scan locations to over 5,000 ppsm in areas between scan set ups.
+
+The TLS sites on the WGEW used GCPs which were located using TotalStation and back azimuth measurement from USGS benchmarks.
+
+|Location|Date|Projection|ESPG|RMSE_z [cm]|RMSE_h [cm]|
+|--------|----|----------|----|-----------|-----------|
+|Lucky Hills Shrubland|10/1/2015|WGS84 UTM Zone 12N|26912|&plusmn;1|&plusmn;2|
+|Kendall Grassland|9/24/2015|WGS84 UTM Zone 12N|26912|&plusmn;1|&plusmn;2|
+|Kendall Grassland|10/9/2015|WGS84 UTM Zone 12N|26912|&plusmn;1|&plusmn;2|
+|Santa Rita Woodland|8/25/2016|WGS84 UTM Zone 12N|26912|&plusmn;1|&plusmn;2|
+|Santa Rita Woodland|9/30/2016|WGS84 UTM Zone 12N|26912|&plusmn;1|&plusmn;2|
