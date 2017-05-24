@@ -20,14 +20,14 @@ The values provided below are mostly from the vendor reports which used known su
 
 # Terrestrial laser scanning
 
-The TLS models were georeferenced in [Riegl RiScan software](http://www.riegl.com/products/software-packages/)
+The TLS point clouds were geo-referenced in [Riegl RiScan software](http://www.riegl.com/products/software-packages/)
 
-Point Cloud density ranged from ~10 ppsm at points far from the scan locations to over 5,000 ppsm in areas between scan set ups.
+TLS point cloud density ranged widely from <10 ppsm in areas far from the scanner, to over 6,000 ppsm in areas between scan set ups. Areas immediately around the scan units had up to 80,000 ppsm.
 
 The TLS sites on the WGEW used GCPs which were located using TotalStation and back azimuth measurement from USGS benchmarks.
 
 |Location|Date|Projection|ESPG|RMSE_z [cm]|RMSE_h [cm]|
-|--------|----|----------|----|-----------|-----------|
+|--------|----|----------|----|-----------|-----------|----|
 |Lucky Hills Shrubland|10/1/2015|WGS84 UTM Zone 12N|26912|&plusmn;1|&plusmn;2|
 |Kendall Grassland|9/24/2015|WGS84 UTM Zone 12N|26912|&plusmn;1|&plusmn;2|
 |Kendall Grassland|10/9/2015|WGS84 UTM Zone 12N|26912|&plusmn;1|&plusmn;2|
