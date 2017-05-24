@@ -5,7 +5,8 @@ This repository contains quickstart tutorials, links to data and metadata, and o
 
 # Hardware
 <img src="https://www.tacc.utexas.edu/image/journal/article?img_id=1337469&t=1469547832564" width="400">
-These repository scripts were run on local workstations and on [Jetstream](https://jetstream-cloud.org/) cloud resources. 
+
+The NSF XSEDE [Jetstream](https://jetstream-cloud.org/) Cloud was used to produce and analyze point clouds. 
 
 ## Desktop Workstations
 
