@@ -113,10 +113,10 @@ PDAL uses .json files for executing pipelines.
 [CloudCompare Wiki Alignment and Registration](http://www.cloudcompare.org/doc/wiki/index.php?title=Alignment_and_Registration)
 
 Point clouds projected in different datums and geoids can have 
-significant misalignments (not necessarily errors). When I first load 
-each point cloud into Cloud Compare I can see they do not line up exactly.
+significant misalignment. When I first load 
+each point cloud into CloudCompare I can see they do not line up exactly.
 
-Are these misalignent 'measurement error'? Not really. 
+Are these misalignments 'measurement errors'? Not really. 
 
 For point clouds that were already projected, I used the Rotate/Translate axis alignment 
 tool to move the clouds in the x,y, and z axis. If the point clouds have similar
