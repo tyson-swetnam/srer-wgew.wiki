@@ -10,6 +10,21 @@ We did modify the scale of sUAS and handheld SfM generated from the a6000 and DJ
 For all of our analyses we use ground control points when available. When GCPs were not available, 
 we used the TLS point cloud as a first order reference in CloudCompare using [3-point picking](http://www.cloudcompare.org/doc/wiki/index.php?title=Point_picking) and then [Fine alignment](http://www.cloudcompare.org/doc/wiki/index.php?title=ICP).
 
+## Point Cloud Density 
+
+We calculated point cloud densities within the AOI for the study area. For the terrestrial lidar we calculated these values in the area immediately around the scan locations; for areas further away the point density drops off toward zero.
+
+* Load the point cloud
+* Select Tools > Other > Density
+
+|Parameter|Selection|
+|---------|---------|
+|Method|Precise|
+|radius|0.5642|
+|Output|Surface Density|
+
+This will calculate the density of the surface area equivalent to 1 m<sup>2</sup>
+
 ## Estimating Height above ground level (agl)
 
 * Load the .bin file or .las/.laz files into CloudCompare
