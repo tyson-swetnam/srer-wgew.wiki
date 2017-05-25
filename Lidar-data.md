@@ -1,9 +1,5 @@
 # Aerial Lidar data 
-
-## Projection and instrument uncertainty
-
-The values provided below are mostly from the vendor reports which used known surfaces (e.g. runways) and ground control surveys to establish uncertainty. In the case of the sUAS Velodyne 32, [Sankey et. al. (2017)](http://onlinelibrary.wiley.com/doi/10.1002/rse2.44/full) reported the RMSE for the instrument over WGEW.
-
+ 
 ### Manned aerial lidar
 
 |Location|Vendor Lidar Report|Ground Survey Report|
