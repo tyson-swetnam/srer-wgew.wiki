@@ -129,6 +129,10 @@ paste the transform of the cloned transect.
 
 Note: when working with exceptionally large point clouds (50-100 Gb in RAM) be sure to save often!.
 
+## Projection and instrument uncertainty
+
+The values provided below are mostly from the vendor reports which used known surfaces (e.g. runways) and ground control surveys to establish uncertainty. In the case of the sUAS Velodyne 32, [Sankey et. al. (2017)](http://onlinelibrary.wiley.com/doi/10.1002/rse2.44/full) reported the RMSE for the instrument over WGEW.
+
 ## PDAL reprojection
 
 eBee projections were WGS84 in Latitude and Longitude, while the other datasets use UTM. To change I used a PDAL pipeline reproject.json:
