@@ -33,8 +33,16 @@ $ sudo chown ${USER}:${USER} ebee_utm.las
   ]
 }
 ```
+## Outlier Removal
 
-### Display in Entwine/Potree/Greyhound
+I created PDAL pipelines to remove vertical outliers and to establish 
+height above ground (hag) for each of the point clouds.
+
+PDAL uses .json files for executing pipelines.
+
+[filters.mad](https://www.pdal.io/stages/filters.mad.html)
+
+## Display in Entwine/Potree/Greyhound
 
 After finishing the analyses I used Entwine to create web browser viewable data.
 
