@@ -15,6 +15,8 @@ This repository contains quickstart tutorials, links to data and metadata, and o
 [![Phantom 4 sUAS SfM](https://i.ytimg.com/vi/IklFgsnGG0c/maxresdefault.jpg)](https://www.youtube.com/watch?v=IklFgsnGG0c "Phantom 4 sUAS SfM")
 
 ### BirdsEyeView Firefly6
+[![Firefly6 sUAS](https://i.ytimg.com/vi/xgNtQymN5GQ/maxresdefault.jpg)](https://youtu.be/xgNtQymN5GQ "Firefly6 sUAS")
+
 #### SfM First attempt
 [![Firefly6 sUAS SfM 1](https://i.ytimg.com/vi/c1_yFK5jYC8/maxresdefault.jpg)](https://youtu.be/c1_yFK5jYC8 "Firefly6 sUAS SfM 1")
 #### SfM First attempt tighter zoom
