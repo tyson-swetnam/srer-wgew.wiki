@@ -49,14 +49,9 @@ TLS point cloud density ranged widely from <10 ppsm in areas far from the scanne
 
 The TLS sites on the WGEW used GCPs which were located using TotalStation and back azimuth measurement from USGS benchmarks.
 
-|Location|Date|LAS version|Projection|ESPG|
-|--------|----|-----------|----------|----|
-|Lucky Hills|10/8/2015|1.2|WGS84 UTM Zone 12N|26912|
-|Kendall|10/8/2015|1.2|WGS84 UTM Zone 12N|26912|
-|Lucky Hills|10/1/2015|1.2|WGS84 UTM Zone 12N|26912|
-|Kendall|9/24/2015|1.2|WGS84 UTM Zone 12N|26912|
-|Santa Rita|8/25/2016|1.2|WGS84 UTM Zone 12N|26912|
-|Santa Rita|9/30/2016|1.2|WGS84 UTM Zone 12N|26912|
+|LAS version|Projection|ESPG|
+|-----------|----------|----|
+|1.2|WGS84 UTM Zone 12N|26912|
 
 |Location|Date|Bare Earth RMSE<sub>z</sub> [cm]|RMSE<sub>h</sub> [cm]|mean PPSM (p/m<sup>2</sup>)|max PPSM|
 |--------|----|--------------------------------|---------------------|---------------------------|--------|
