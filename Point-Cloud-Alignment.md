@@ -10,6 +10,45 @@ We did modify the scale of sUAS and handheld SfM generated from the a6000 and DJ
 For all of our analyses we use ground control points when available. When GCPs were not available, 
 we used the TLS point cloud as a first order reference in CloudCompare using [3-point picking](http://www.cloudcompare.org/doc/wiki/index.php?title=Point_picking) and then [Fine alignment](http://www.cloudcompare.org/doc/wiki/index.php?title=ICP).
 
+## Estimating Height above ground level (agl)
+
+* Load the .bin file or .las/.laz files into CloudCompare
+* Select the Cloth Simulation Filter (CSF) tool (Zhang et al. 2016) and generate ground points from the aerial lidar.
+
+|CSF Settings|General Parameter|
+|------------|-----------------|
+|Scene|Steep slope|
+|Slope Processing|**X**|
+
+|CSF Settings|Advanced Parameter|
+|------------|------------------|
+|Cloth Resolution|1 m|
+|Max Iterations|500|
+|Classificaiton threshold|0.1 m|
+
+* Open the cloud-to-cloud distance tool (Tools > Distance > Cloud/Cloud)
+* Select the 'Compared' cloud as the terrestrial lidar or SfM point cloud
+* Select the ground points from the aerial lidar as the 'Reference' cloud
+* For the Distance Computation select the following parameters:
+
+|General Parameter|set|
+|-----------------|---|
+|Octree|Auto|
+|split X,Y and Z components|**X**|
+|multi-threaded|# cores|
+
+|Local modelling|set|
+|---------------|---|
+|local model|NONE|
+
+After the computation is done, select the aligned cloud's "Active" scalar field to "C2C absolute distances (Z)" in the Properties window.
+
+To convert into coordinate height Z instead of elevation (Edit->Scalar fields->Set SF as coordinate(s)). The resultant point cloud will be in units of height AGL. 
+ 
+
+* [Zhang W, Qi J, Wan P, Wang H, Xie D, Wang X, Yan G. An Easy-to-Use Airborne LiDAR Data Filtering Method Based on Cloth Simulation. Remote Sensing. 2016; 8(6):501](https://www.researchgate.net/profile/Wuming_Zhang2)
+* CSF Website
+
 ## Multiscale Model to Model Cloud Comparison (M3C2)
 
 M3C2 was developed by [Lague et al. (2013)](https://geosciences.univ-rennes1.fr/IMG/pdf/Accurate_3D_point_cloud_comparison_Lague_et_al-_revised_with_figures_feb2013.pdf)
