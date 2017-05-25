@@ -23,12 +23,14 @@ We calculated point cloud densities within the AOI for the study area. For the t
 |radius|0.5642|
 |Output|Surface Density|
 
-This will calculate the density of the surface area equivalent to 1 m<sup>2</sup>
+This will calculate the density of the surface area equivalent to 1 m<sup>2</sup>. 
 
-![](http://de.cyverse.org/dl/d/6B4F129F-D69C-4EFC-8DBD-63B6A82925D7/kendall_tls_surface_density.png)
+To view the histogram: Edit > Scalar Fields > Show Histogram
+
+![](https://github.com/tyson-swetnam/lidar_sfm_data_fusion/blob/master/img/kendall_tls_surface_density.png)
 
 ## Estimating Height above ground level (agl)
-![](http://de.cyverse.org/dl/d/42527966-F6B8-4AB3-9251-CAD983DA5A1C/kendall_grass_als_side_agl.png)
+![](https://github.com/tyson-swetnam/lidar_sfm_data_fusion/blob/master/img/kendall_grass_als_side_agl.png)
 
 * Load the .bin file or .las/.laz files into CloudCompare
 * Select the Cloth Simulation Filter (CSF) tool (Zhang et al. 2016) and generate ground points from the aerial lidar.
@@ -63,7 +65,7 @@ After the computation is done, select the aligned cloud's "Active" scalar field 
 
 To convert into coordinate height Z instead of elevation (Edit->Scalar fields->Set SF as coordinate(s)). The resultant point cloud will be in units of height AGL. 
 
-![](http://de.cyverse.org/dl/d/EFF91648-3E62-4EB9-954E-EE0413B13556/kendall_grass_tls_agl.png)
+![](https://github.com/tyson-swetnam/lidar_sfm_data_fusion/blob/master/img/kendall_grass_tls_agl.png)
  
 
 * [Zhang W, Qi J, Wan P, Wang H, Xie D, Wang X, Yan G. An Easy-to-Use Airborne LiDAR Data Filtering Method Based on Cloth Simulation. Remote Sensing. 2016; 8(6):501](https://www.researchgate.net/profile/Wuming_Zhang2)
