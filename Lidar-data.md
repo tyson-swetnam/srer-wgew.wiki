@@ -55,7 +55,7 @@ The TLS sites on the WGEW used GCPs which were located using TotalStation and ba
 
 |Pulse Rate (kHz)|Divergence (mrad @1/e)|min Distance (m)|Pulse Footprint (mm)|
 |----------------|----------------------|----------------|--------------------|
-|700|0.3|1.5|3|
+|300|0.3|1.5|3|
 
 |Location|Date|Bare Earth RMSE<sub>z</sub> [cm]|RMSE<sub>h</sub> [cm]|mean PPSM (p/m<sup>2</sup>)|max PPSM|
 |--------|----|--------------------------------|---------------------|---------------------------|--------|
