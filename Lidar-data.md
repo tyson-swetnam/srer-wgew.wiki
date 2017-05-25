@@ -55,8 +55,8 @@ The TLS sites on the WGEW used GCPs which were located using TotalStation and ba
 
 |Location|Date|Bare Earth RMSE<sub>z</sub> [cm]|RMSE<sub>h</sub> [cm]|mean PPSM (p/m<sup>2</sup>)|max PPSM|
 |--------|----|--------------------------------|---------------------|---------------------------|--------|
-|Lucky Hills|10/1/2015|&plusmn;1|&plusmn;2|5000|100,000|
-|Kendall|9/24/2015|&plusmn;1|&plusmn;2|5,000|95,000|
-|Kendall|10/9/2015|&plusmn;1|&plusmn;2|5,000|95,000|
+|Lucky Hills|10/1/2015|&plusmn;1|&plusmn;2|9,000|60,000|
+|Kendall|9/24/2015|&plusmn;1|&plusmn;2|9,000|55,000|
+|Kendall|10/9/2015|&plusmn;1|&plusmn;2|8,000|65,000|
 |Santa Rita|8/25/2016|&plusmn;1|&plusmn;2|5,000|95,000|
 |Santa Rita|9/30/2016|&plusmn;1|&plusmn;2|5,000|95,000|
