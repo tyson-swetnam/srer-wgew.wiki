@@ -43,7 +43,7 @@ Both locations used the Velodyne 32 with the same settings
 
 # Terrestrial laser scanning
 
-The TLS point clouds were geo-referenced in [Riegl RiScan software](http://www.riegl.com/products/software-packages/)
+We used A [Reigl VZ-400](http://www.riegl.com/products/terrestrial-scanning/produktdetail/product/scanner/5/) for our scans. The raw scan point clouds were geo-referenced in [Riegl RiScan software](http://www.riegl.com/products/software-packages/) using the known GCPs.
 
 TLS point cloud density ranged widely from <10 ppsm in areas far from the scanner, to over 6,000 ppsm in areas between scan set ups. Areas immediately around the scan units had up to 80,000 ppsm.
 
@@ -52,6 +52,10 @@ The TLS sites on the WGEW used GCPs which were located using TotalStation and ba
 |LAS version|Projection|ESPG|
 |-----------|----------|----|
 |1.2|WGS84 UTM Zone 12N|26912|
+
+|Pulse Rate (kHz)|Divergence (mrad @1/e)|min Distance (m)|Pulse Footprint (mm)|
+|----------------|----------------------|----------------|--------------------|
+|700|0.3|1.5|3|
 
 |Location|Date|Bare Earth RMSE<sub>z</sub> [cm]|RMSE<sub>h</sub> [cm]|mean PPSM (p/m<sup>2</sup>)|max PPSM|
 |--------|----|--------------------------------|---------------------|---------------------------|--------|
