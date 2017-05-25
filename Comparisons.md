@@ -93,3 +93,90 @@ Scales for the Kendall Grassland September vs October scans
 |------------|-------|
 |defaults | |
 
+# Terrestrial lidar vs
+
+In this section I compare the differences in measured values from the terrestrial lidar to the other point clouds
+
+### Bare Earth
+|Kendall Grassland|RMSE<sub>z</sub>|RMSE<sub>h</sub>|
+|-----------------|----------------|----------------|
+|TLS|&plusmn;?|&plusmn;?|
+|sUAS lidar|&plusmn;?|&plusmn;?|
+|sUAS eBee SfM|&plusmn;?|&plusmn;?|
+|Manned aerial lidar|&plusmn;?|&plusmn;?|
+
+|Lucky Hills Shrubland|RMSE<sub>z</sub>|RMSE<sub>h</sub>|
+|---------------------|----------------|----------------|
+|TLS|&plusmn;?|&plusmn;?|
+|sUAS lidar|&plusmn;?|&plusmn;?|
+|sUAS eBee SfM|&plusmn;?|&plusmn;?|
+|Manned aerial lidar|&plusmn;?|&plusmn;?|
+
+|Santa Rita Woodland|RMSE<sub>z</sub>|RMSE<sub>h</sub>|
+|-------------------|----------------|----------------|
+|TLS|&plusmn;?|&plusmn;?|
+|sUAS Firefly6 SfM|&plusmn;?|&plusmn;?|
+|sUAS Phantom 4 SfM|&plusmn;?|&plusmn;?|
+|Manned aerial lidar|&plusmn;?|&plusmn;?|
+
+### Herbaceous (grasses)
+
+|Kendall Grassland|RMSE<sub>z</sub>|RMSE<sub>h</sub>|
+|-----------------|----------------|----------------|
+|TLS|&plusmn;?|&plusmn;?|
+|sUAS lidar|&plusmn;?|&plusmn;?|
+|sUAS eBee SfM|&plusmn;?|&plusmn;?|
+|Manned aerial lidar|&plusmn;?|&plusmn;?|
+
+|Santa Rita Woodland|RMSE<sub>z</sub>|RMSE<sub>h</sub>|
+|-------------------|----------------|----------------|
+|TLS|&plusmn;?|&plusmn;?|
+|sUAS lidar|&plusmn;?|&plusmn;?|
+|sUAS eBee SfM|&plusmn;?|&plusmn;?|
+|Manned aerial lidar|&plusmn;?|&plusmn;?|
+
+### Short (<2 m) Woody shrubs
+
+|Kendall Grassland|RMSE<sub>z</sub>|RMSE<sub>h</sub>|
+|-----------------|----------------|----------------|
+|TLS|&plusmn;?|&plusmn;?|
+|sUAS lidar|&plusmn;?|&plusmn;?|
+|sUAS eBee SfM|&plusmn;?|&plusmn;?|
+|Manned aerial lidar|&plusmn;?|&plusmn;?|
+
+|Lucky Hills Shrubland|RMSE<sub>z</sub>|RMSE<sub>h</sub>|
+|---------------------|----------------|----------------|
+|TLS|&plusmn;?|&plusmn;?|
+|sUAS lidar|&plusmn;?|&plusmn;?|
+|sUAS eBee SfM|&plusmn;?|&plusmn;?|
+|Manned aerial lidar|&plusmn;?|&plusmn;?|
+
+|Santa Rita Woodland|RMSE<sub>z</sub>|RMSE<sub>h</sub>|
+|-------------------|----------------|----------------|
+|TLS|&plusmn;?|&plusmn;?|
+|sUAS Firefly6 SfM|&plusmn;?|&plusmn;?|
+|sUAS Phantom 4 SfM|&plusmn;?|&plusmn;?|
+|Manned aerial lidar|&plusmn;?|&plusmn;?|
+
+### Tall (>2 m) woody shrubs
+
+|Kendall Grassland|RMSE<sub>z</sub>|RMSE<sub>h</sub>|
+|-----------------|----------------|----------------|
+|TLS|&plusmn;?|&plusmn;?|
+|sUAS lidar|&plusmn;?|&plusmn;?|
+|sUAS eBee SfM|&plusmn;?|&plusmn;?|
+|Manned aerial lidar|&plusmn;?|&plusmn;?|
+
+|Lucky Hills Shrubland|RMSE<sub>z</sub>|RMSE<sub>h</sub>|
+|---------------------|----------------|----------------|
+|TLS|&plusmn;?|&plusmn;?|
+|sUAS lidar|&plusmn;?|&plusmn;?|
+|sUAS eBee SfM|&plusmn;?|&plusmn;?|
+|Manned aerial lidar|&plusmn;?|&plusmn;?|
+
+|Santa Rita Woodland|RMSE<sub>z</sub>|RMSE<sub>h</sub>|
+|-------------------|----------------|----------------|
+|TLS|&plusmn;?|&plusmn;?|
+|sUAS Firefly6 SfM|&plusmn;?|&plusmn;?|
+|sUAS Phantom 4 SfM|&plusmn;?|&plusmn;?|
+|Manned aerial lidar|&plusmn;?|&plusmn;?| 
