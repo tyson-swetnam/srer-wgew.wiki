@@ -53,10 +53,19 @@ TLS point cloud density ranged widely from <10 ppsm in areas far from the scanne
 
 The TLS sites on the WGEW used GCPs which were located using TotalStation and back azimuth measurement from USGS benchmarks.
 
-|Location|Date|Projection|ESPG|RMSE_z [cm]|RMSE_h [cm]|
-|--------|----|----------|----|-----------|-----------|
-|Lucky Hills Shrubland|10/1/2015|WGS84 UTM Zone 12N|26912|&plusmn;1|&plusmn;2|
-|Kendall Grassland|9/24/2015|WGS84 UTM Zone 12N|26912|&plusmn;1|&plusmn;2|
-|Kendall Grassland|10/9/2015|WGS84 UTM Zone 12N|26912|&plusmn;1|&plusmn;2|
-|Santa Rita Woodland|8/25/2016|WGS84 UTM Zone 12N|26912|&plusmn;1|&plusmn;2|
-|Santa Rita Woodland|9/30/2016|WGS84 UTM Zone 12N|26912|&plusmn;1|&plusmn;2|
+|Location|Date|LAS version|Projection|ESPG|
+|--------|----|-----------|----------|----|
+|Lucky Hills|10/8/2015|1.2|WGS84 UTM Zone 12N|26912|
+|Kendall|10/8/2015|1.2|WGS84 UTM Zone 12N|26912|
+|Lucky Hills|10/1/2015|1.2|WGS84 UTM Zone 12N|26912|
+|Kendall|9/24/2015|1.2|WGS84 UTM Zone 12N|26912|
+|Santa Rita|8/25/2016|1.2|WGS84 UTM Zone 12N|26912|
+|Santa Rita|9/30/2016|1.2|WGS84 UTM Zone 12N|26912|
+
+|Location|Date|Bare Earth RMSE<sub>z</sub> [cm]|RMSE<sub>h</sub> [cm]|mean PPSM (p/m<sup>2</sup>)|max PPSM|
+|--------|----|--------------------------------|---------------------|---------------------------|--------|
+|Lucky Hills|10/1/2015|&plusmn;1|&plusmn;2|5000|100,000|
+|Kendall|9/24/2015|&plusmn;1|&plusmn;2|5,000|95,000|
+|Kendall|10/9/2015|&plusmn;1|&plusmn;2|5,000|95,000|
+|Santa Rita|8/25/2016|&plusmn;1|&plusmn;2|5,000|95,000|
+|Santa Rita|9/30/2016|&plusmn;1|&plusmn;2|5,000|95,000|
