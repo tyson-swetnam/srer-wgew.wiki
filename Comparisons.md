@@ -98,26 +98,30 @@ Scales for the Kendall Grassland September vs October scans
 In this section I compare the differences in measured values from the terrestrial lidar to the other point clouds
 
 ### Bare Earth
+
+In the following tables I compare the terrestrial lidar scan from the Reigl VZ-400 to itself (if there were two scans, as was the case in Kendall Grassland and Santa Rita UA-C), ServiceDrone Velodyne lidar, the manned aerial lidar (Woolpert and Sanborn), the eBee SFM, the DJI Phantom 4 SfM, the FireFLY6 SfM, and the DJI Osmo SfM.
+
 |Kendall Grassland|RMSE<sub>z</sub>|RMSE<sub>h</sub>|
 |-----------------|----------------|----------------|
 |TLS|&plusmn;?|&plusmn;?|
 |sUAS lidar|&plusmn;?|&plusmn;?|
 |sUAS eBee SfM|&plusmn;?|&plusmn;?|
-|Manned aerial lidar|&plusmn;?|&plusmn;?|
+|Woolpert lidar|&plusmn;?|&plusmn;?|
 
 |Lucky Hills Shrubland|RMSE<sub>z</sub>|RMSE<sub>h</sub>|
 |---------------------|----------------|----------------|
 |TLS|&plusmn;?|&plusmn;?|
 |sUAS lidar|&plusmn;?|&plusmn;?|
 |sUAS eBee SfM|&plusmn;?|&plusmn;?|
-|Manned aerial lidar|&plusmn;?|&plusmn;?|
+|Woolpert lidar|&plusmn;?|&plusmn;?|
 
 |Santa Rita Woodland|RMSE<sub>z</sub>|RMSE<sub>h</sub>|
 |-------------------|----------------|----------------|
 |TLS|&plusmn;?|&plusmn;?|
 |sUAS Firefly6 SfM|&plusmn;?|&plusmn;?|
 |sUAS Phantom 4 SfM|&plusmn;?|&plusmn;?|
-|Manned aerial lidar|&plusmn;?|&plusmn;?|
+|Osmo SfM|&plusmn;?|&plusmn;?|
+|Sanborn lidar|&plusmn;?|&plusmn;?|
 
 ### Herbaceous (grasses)
 
@@ -126,14 +130,14 @@ In this section I compare the differences in measured values from the terrestria
 |TLS|&plusmn;?|&plusmn;?|
 |sUAS lidar|&plusmn;?|&plusmn;?|
 |sUAS eBee SfM|&plusmn;?|&plusmn;?|
-|Manned aerial lidar|&plusmn;?|&plusmn;?|
+|Woolpert lidar|&plusmn;?|&plusmn;?|
 
 |Santa Rita Woodland|RMSE<sub>z</sub>|RMSE<sub>h</sub>|
 |-------------------|----------------|----------------|
 |TLS|&plusmn;?|&plusmn;?|
 |sUAS lidar|&plusmn;?|&plusmn;?|
 |sUAS eBee SfM|&plusmn;?|&plusmn;?|
-|Manned aerial lidar|&plusmn;?|&plusmn;?|
+|Sanborn lidar|&plusmn;?|&plusmn;?|
 
 ### Short (<2 m) Woody shrubs
 
@@ -142,21 +146,22 @@ In this section I compare the differences in measured values from the terrestria
 |TLS|&plusmn;?|&plusmn;?|
 |sUAS lidar|&plusmn;?|&plusmn;?|
 |sUAS eBee SfM|&plusmn;?|&plusmn;?|
-|Manned aerial lidar|&plusmn;?|&plusmn;?|
+|Woolpert lidar|&plusmn;?|&plusmn;?|
 
 |Lucky Hills Shrubland|RMSE<sub>z</sub>|RMSE<sub>h</sub>|
 |---------------------|----------------|----------------|
 |TLS|&plusmn;?|&plusmn;?|
 |sUAS lidar|&plusmn;?|&plusmn;?|
 |sUAS eBee SfM|&plusmn;?|&plusmn;?|
-|Manned aerial lidar|&plusmn;?|&plusmn;?|
+|Woolpert lidar|&plusmn;?|&plusmn;?|
 
 |Santa Rita Woodland|RMSE<sub>z</sub>|RMSE<sub>h</sub>|
 |-------------------|----------------|----------------|
 |TLS|&plusmn;?|&plusmn;?|
 |sUAS Firefly6 SfM|&plusmn;?|&plusmn;?|
 |sUAS Phantom 4 SfM|&plusmn;?|&plusmn;?|
-|Manned aerial lidar|&plusmn;?|&plusmn;?|
+|Osmo SfM|&plusmn;?|&plusmn;?|
+|Sanborn lidar|&plusmn;?|&plusmn;?|
 
 ### Tall (>2 m) woody shrubs
 
@@ -165,18 +170,19 @@ In this section I compare the differences in measured values from the terrestria
 |TLS|&plusmn;?|&plusmn;?|
 |sUAS lidar|&plusmn;?|&plusmn;?|
 |sUAS eBee SfM|&plusmn;?|&plusmn;?|
-|Manned aerial lidar|&plusmn;?|&plusmn;?|
+|Woolpert lidar|&plusmn;?|&plusmn;?|
 
 |Lucky Hills Shrubland|RMSE<sub>z</sub>|RMSE<sub>h</sub>|
 |---------------------|----------------|----------------|
 |TLS|&plusmn;?|&plusmn;?|
 |sUAS lidar|&plusmn;?|&plusmn;?|
 |sUAS eBee SfM|&plusmn;?|&plusmn;?|
-|Manned aerial lidar|&plusmn;?|&plusmn;?|
+|Woolpert lidar|&plusmn;?|&plusmn;?|
 
 |Santa Rita Woodland|RMSE<sub>z</sub>|RMSE<sub>h</sub>|
 |-------------------|----------------|----------------|
 |TLS|&plusmn;?|&plusmn;?|
 |sUAS Firefly6 SfM|&plusmn;?|&plusmn;?|
 |sUAS Phantom 4 SfM|&plusmn;?|&plusmn;?|
-|Manned aerial lidar|&plusmn;?|&plusmn;?| 
+|Osmo SfM|&plusmn;?|&plusmn;?|
+|Sanborn lidar|&plusmn;?|&plusmn;?| 
