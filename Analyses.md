@@ -18,6 +18,7 @@ To view the histogram: Edit > Scalar Fields > Show Histogram
 ![](https://github.com/tyson-swetnam/lidar_sfm_data_fusion/blob/master/img/kendall_tls_surface_density.png)
 
 ## Estimating Height above ground level (agl)
+
 ![](https://github.com/tyson-swetnam/lidar_sfm_data_fusion/blob/master/img/kendall_grass_als_side_agl.png)
 
 * Load the .bin file or .las/.laz files into CloudCompare
@@ -34,9 +35,9 @@ To view the histogram: Edit > Scalar Fields > Show Histogram
 |Max Iterations|500|
 |Classification threshold|0.1 m|
 
-* Open the cloud-to-cloud distance tool (Tools > Distance > Cloud/Cloud)
+* Open the cloud-to-cloud distance tool (Tools > Distance > Cloud/Cloud or Cloud/Mesh)
 * Select the 'Compared' cloud as the terrestrial lidar or SfM point cloud
-* Select the ground points from the aerial lidar as the 'Reference' cloud
+* Select the ground points from the aerial lidar as the 'Reference' Cloud or Mesh
 * For the Distance Computation select the following parameters:
 
 |General Parameter|set|
