@@ -12,8 +12,8 @@ In the Kendall and Lucky Hills sites rebar pins were used for GCP. Their locatio
 
 |Location|# GCPs|RMSE<sub>h</sub> (mm)|RMSE<sub>z</sub> (mm)|
 |--------|------|---------------------|---------------------|
-|Kendall|5|10|?|
-|Lucky Hills|7|10|?| 
+|Kendall|5|10|10|
+|Lucky Hills|7|10|10| 
 
 ## Terrestrial laser scanning
 
