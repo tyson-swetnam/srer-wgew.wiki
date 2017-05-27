@@ -51,11 +51,11 @@ The Service Drone with [Velodyne 32 lidar](https://github.com/tyson-swetnam/lida
 
 ## Firefly6 SfM 
 
-The FireFLY6 GNSS was not integrated with the Sony a600. To geo reference the point cloud features visible in the terrestrial lidar or aerial lidar point clouds were used. In cases where surveyed GCPs were not visible, large embedded features like cobbles, road marks, fence posts, or woody snags and stumps were used.
+The FireFLY6 GNSS was not integrated with the Sony a6000. To geo-reference the point cloud features visible in the terrestrial lidar or aerial lidar point clouds were used. In cases where surveyed GCPs were not visible, large embedded features like cobbles, road marks, fence posts, or woody snags and stumps were used in CloudCompare [3-point-picking Align tool](http://www.cloudcompare.org/doc/wiki/index.php?title=Align).
 
 ## Hand held SfM
 
-The terrestrial SfM from the Sony a6000 and DJI Osmo Zenmuse x3 and x5 did not have any GPS tags associated with the imagery or video. The GCP targets used by the Phantom 4 SfM and surveyed with the Trimble R10 GNSS system were used to georeference the point clouds, as well as the scale bars. 
+The terrestrial SfM from the Sony a6000 and DJI Osmo Zenmuse x3 and x5 did not have any GPS tags associated with the imagery or video. The GCP targets used by the Phantom 4 SfM and surveyed with the Trimble R10 GNSS system were used to georeference the point clouds, as well as the scale bars, when visible in the Agisoft model. For models without suitable GCPs we used the CloudCompare 3-point-picking Align tool.
 
 ## eBee SfM
 
