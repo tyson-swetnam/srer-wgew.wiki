@@ -117,6 +117,7 @@ In this section I compare the differences in measured values of different types 
 In the following tables I present the results from comparing a terrestrial lidar scan from the Reigl VZ-400 to (1) itself if there were two scans at the site over consecutive dates (as was the case in Kendall Grassland and Santa Rita UA-C), (2) ServiceDrone Velodyne lidar, (3) the manned aerial lidar (Woolpert and Sanborn), (4) the eBee SFM, (5) DJI Phantom 4 SfM, (6) FireFLY6 SfM, and (7) DJI Osmo SfM.
 
 Terrestrial lidar vs 
+
 |Kendall Grassland|RMSE<sub>z</sub>|RMSE<sub>h</sub>|
 |-----------------|----------------|----------------|
 |TLS|&plusmn;?|&plusmn;?|
