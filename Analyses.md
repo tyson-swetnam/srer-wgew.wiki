@@ -64,15 +64,17 @@ To convert into coordinate height Z instead of elevation (Edit->Scalar fields->S
 
 We use Multiscale Model to Model Cloud Comparison (M3C2)([Lague et al. 2013](https://geosciences.univ-rennes1.fr/IMG/pdf/Accurate_3D_point_cloud_comparison_Lague_et_al-_revised_with_figures_feb2013.pdf)). M3C2 was developed by Lague et al. (2013) for analyzing geomorphic change along river banks using terrestrial laser scanning. [M3C2 plugin](http://www.cloudcompare.org/doc/wiki/index.php?title=M3C2_(plugin)) for CloudCompare (v2.9.1) is ideal for our point cloud comparisons because it evaluates change in the horizontal, vertical, and orthogonal directions. 
 
-The comparison tools use 'core' points which decimate point clouds to scales which are suitable for analyses. This is important with dense data like the TLS and sUAS sfm.
+The comparison tools use 'core' points which decimate point clouds to scales which are suitable for analyses. This is important with variable density data like the TLS and extremely dense data, like the sUAS and hand held SfM.
 
-* operates directly on point clouds without meshing or gridding.
-* computes the local distance between two point clouds along the normal surface direction
+Other benefits of the M3C2:
+
+* operates directly on point clouds without meshing or gridding,
+* computes the local distance between two point clouds along the normal surface direction,
 * estimates for each distance measurement a confidence interval depending on point cloud roughness and registration error.
 
-For our M3C2 analyses of height difference (dz) we set one cloud as the 'reference' (Cloud #1) 
+For our M3C2 analyses of height difference (dz) we set the terrestrial lidar cloud as the 'reference' (Cloud #1). We subsampled the terrestrial lidar cloud to the same scale for each test cloud. We assumed that the registration error between the two lidar clouds was ~2 cm.
 
-Scales for the Kendall Grassland September vs October scans
+Scalars for the Kendall Grassland September vs October scans:
 
 |M3C2 Main Parameters|Scalars|Scalars|
 |--------------------|-------|-------|
@@ -95,6 +97,8 @@ Scales for the Kendall Grassland September vs October scans
 |defaults | |
 
 # Cross comparisons of point cloud accuracy
+
+In the case of the aerial lidar vs terrestrial lidar, I used the lower density cloud as the 'normals' layer. The scale parameters were 'guessed' by the M3C2 module based on the sample.
 
 In this section I compare the differences in measured values of different types of sensing to other point clouds.
 
@@ -153,10 +157,10 @@ Terrestrial lidar vs
 
 ### Short (<2 m) Woody shrubs
 
-|Kendall Grassland|RMSE<sub>z</sub>|RMSE<sub>h</sub>|
-|-----------------|----------------|----------------|
-|TLS|&plusmn;?|&plusmn;?|
-|sUAS lidar|&plusmn;?|&plusmn;?|
+|Kendall Grassland|RMSE<sub>z</sub>|RMSE<sub>h</sub>|M3C2 distance|
+|-----------------|----------------|----------------|-------------|
+|TLS|&plusmn;?|&plusmn;?| |
+|sUAS lidar|&plusmn;?|&plusmn;?|-0.65 0&plusmn;1.1|
 |sUAS eBee SfM|&plusmn;?|&plusmn;?|
 |Woolpert lidar|&plusmn;?|&plusmn;?|
 
