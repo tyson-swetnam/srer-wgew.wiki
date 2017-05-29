@@ -46,4 +46,4 @@ In QGIS I used the default Raster Calculator to create two types of DEM/DSM of D
 
 * The last DoD<sub>2</sub> compares the eBee DSM to the manned aerial lidar DSM:
 
-   * DoD<sub>1</sub> = DSM<sub>ebee</sub> - DSM<sub>als</sub> 
+   * DoD<sub>2</sub> = DSM<sub>ebee</sub> - DSM<sub>als</sub> 
