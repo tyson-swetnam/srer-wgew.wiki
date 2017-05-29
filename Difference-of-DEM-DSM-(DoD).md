@@ -1,15 +1,15 @@
 # DEM / DSM Creation
 
-In CloudCompare I loaded each of the point cloud data.
+In CloudCompare I loaded the point clouds and selected the Tools > Projection > Rasterize (and contour plot).
 
-Tools > Projection > Rasterize (and countour plot)
+I used the following parameters to generate the initial DEM / DSMs:
 
 |Grid|scalar
 |----|------|
 |Step size|0.5 m|
 |active layer| Height grid values|
 
-|Projection|DoD<sub>1</sub>|DoD<sub>2</sub>
+|Projection|DEM<sub>1</sub>|DSM<sub>2</sub>
 |----------|------|-------|
 |direction|Z|Z|
 |cell height|minimum height|maximum height|
@@ -26,7 +26,7 @@ Tools > Projection > Rasterize (and countour plot)
 
 # Raster Calculations
 
-In QGIS I used the default Raster Calculator to create two types of DEMs of Difference: (1) a minimum elevation DoD<sub>1</sub>, and (2) a maximum elevation DoD<sub>2</sub>
+In QGIS I used the default Raster Calculator to create two types of DEM/DSM of Difference: (1) a minimum elevation DoD<sub>1</sub>, and (2) a maximum elevation DoD<sub>2</sub>
 
 * The first two DoD<sub>1</sub> use the estimated DEM (min height) for the manned aerial lidar and eBee sfm minus the terrestrial lidar minimum height:
 
