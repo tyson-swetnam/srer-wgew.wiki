@@ -104,102 +104,107 @@ In this section I compare the differences in measured values of different types 
 
 | |Terestrial lidar|sUAS lidar|Aerial manned lidar|eBee SfM|Phantom 4 SfM|FireFLY6 SfM|DJI Osmo SfM|
 |-|----------------|----------|-------------------|--------|-------------|------------|------------|
-|Terestrial lidar|Kendall, Santa Rita|
-|sUAS lidar|
-|Aerial manned lidar|
-|eBee SfM|
-|Phantom 4 SfM|
-|FireFLY6 SfM|
-|DJI Osmo SfM| 
+|Terestrial lidar|Kendall, Santa Rita|Kendall, Lucky Hills|Kendall, Lucky Hills, Santa Rita|Kendall, Lucky Hills|Santa Rita|Santa Rita| Santa Rita|
+|sUAS lidar|||Kendall, Lucky Hills|Kendall, Lucky Hills|
+|Aerial manned lidar||||Kendall, Lucky Hills|Santa Rita|Santa Rita|Santa Rita|
+
+
+In the following tables I present the results from comparing terrestrial lidar scans from the Reigl VZ-400 to (1) itself if there were at least two scans at the site over consecutive dates (as was the case in Kendall Grassland and Santa Rita UA-C); (2) ServiceDrone Velodyne lidar at WGEW; (3) the manned aerial lidar (Woolpert and Sanborn) at both WGEW and SRER; (4) the eBee SFM at WGEW; (5) DJI Phantom 4 SfM, (6) FireFLY6 SfM, and (7) DJI Osmo SfM at SRER.
+
+These values represent final estimates of difference after fine alignment of the clouds. The WGEW Woolpert manned aerial lidar, sUAS lidar, and eBee SfM point clouds all required 3-point picking and fine alignment to match with the terrestrial lidar prior to calculating height distances and M3C2. The SRER Sanborn manned lidar aligned well with the terrestrial lidar, and the Phantom 4 SfM used the same GCPs as the terrestrial lidar. The FireFLY6 SfM and DJI Osmo Zenmuse SfM both used 3-point picking and fine alignment with scale changes to align to the aerial lidar, terrestrial lidar, or Phantom 4 SfM.
 
 ### Bare Earth
 
-In the following tables I present the results from comparing a terrestrial lidar scan from the Reigl VZ-400 to (1) itself if there were two scans at the site over consecutive dates (as was the case in Kendall Grassland and Santa Rita UA-C), (2) ServiceDrone Velodyne lidar, (3) the manned aerial lidar (Woolpert and Sanborn), (4) the eBee SFM, (5) DJI Phantom 4 SfM, (6) FireFLY6 SfM, and (7) DJI Osmo SfM.
+#### Height (z), Horizontal (xy), and M3C2 distance
+|Kendall Grassland|RMSE<sub>z</sub> m|RMSE<sub>h</sub> m|M3C2 distance|
+|-----------------|------------------|------------------|-------------|
+|TLS|0.01&plusmn;0.01|0.01&plusmn;0.01| | 
+|sUAS lidar|&plusmn;?|&plusmn;?| |
+|sUAS eBee SfM|0.05&plusmn;1.51|&plusmn;?| |
+|Woolpert lidar|-0.06&plusmn;0.1|&plusmn;?| |
 
-Terrestrial lidar vs 
+|Lucky Hills Shrubland|RMSE<sub>z</sub> m|RMSE<sub>h</sub> m|M3C2 distance|
+|---------------------|------------------|------------------|-------------|
+|sUAS lidar|&plusmn;?|&plusmn;?| |
+|sUAS eBee SfM|&plusmn;?|&plusmn;?| |
+|Woolpert lidar|&plusmn;?|&plusmn;?| |
 
-|Kendall Grassland|RMSE<sub>z</sub>|RMSE<sub>h</sub>|
-|-----------------|----------------|----------------|
-|TLS|&plusmn;?|&plusmn;?|
-|sUAS lidar|&plusmn;?|&plusmn;?|
-|sUAS eBee SfM|&plusmn;?|&plusmn;?|
-|Woolpert lidar|&plusmn;?|&plusmn;?|
-
-|Lucky Hills Shrubland|RMSE<sub>z</sub>|RMSE<sub>h</sub>|
-|---------------------|----------------|----------------|
-|TLS|&plusmn;?|&plusmn;?|
-|sUAS lidar|&plusmn;?|&plusmn;?|
-|sUAS eBee SfM|&plusmn;?|&plusmn;?|
-|Woolpert lidar|&plusmn;?|&plusmn;?|
-
-|Santa Rita Woodland|RMSE<sub>z</sub>|RMSE<sub>h</sub>|
-|-------------------|----------------|----------------|
-|TLS|&plusmn;?|&plusmn;?|
-|sUAS Firefly6 SfM|&plusmn;?|&plusmn;?|
-|sUAS Phantom 4 SfM|&plusmn;?|&plusmn;?|
-|Osmo SfM|&plusmn;?|&plusmn;?|
-|Sanborn lidar|&plusmn;?|&plusmn;?|
+|Santa Rita Woodland|RMSE<sub>z</sub> m|RMSE<sub>h</sub> m|M3C2 distance|
+|-------------------|------------------|------------------|-------------|
+|TLS|0.01&plusmn;0.02|0.01&plusmn;0.02|
+|sUAS Firefly6 SfM|0.12&plusmn;?|&plusmn;?|
+|sUAS Phantom 4 SfM|0.1&plusmn;0.02|0.05&plusmn;0.05|0.88&plusmn;0.1|
+|Osmo SfM|0.05&plusmn;0.12|0.22&plusmn;0.14|0.15&plusmn;0.13|
+|Sanborn lidar|0.08&plusmn;0.1|0.13&plusmn;0.25|0.10&plusmn;0.13|
 
 ### Herbaceous (grasses)
-
-|Kendall Grassland|RMSE<sub>z</sub>|RMSE<sub>h</sub>|
-|-----------------|----------------|----------------|
-|TLS|&plusmn;?|&plusmn;?|
-|sUAS lidar|&plusmn;?|&plusmn;?|
-|sUAS eBee SfM|&plusmn;?|&plusmn;?|
-|Woolpert lidar|&plusmn;?|&plusmn;?|
-
-|Santa Rita Woodland|RMSE<sub>z</sub>|RMSE<sub>h</sub>|
-|-------------------|----------------|----------------|
-|TLS|&plusmn;?|&plusmn;?|
-|sUAS lidar|&plusmn;?|&plusmn;?|
-|sUAS eBee SfM|&plusmn;?|&plusmn;?|
-|Sanborn lidar|&plusmn;?|&plusmn;?|
-
-### Short (<2 m) Woody shrubs
+#### M3C2 Riegl terrestrial lidar vs SfM
 
 |Kendall Grassland|RMSE<sub>z</sub>|RMSE<sub>h</sub>|M3C2 distance|
 |-----------------|----------------|----------------|-------------|
-|TLS|&plusmn;?|&plusmn;?| |
-|sUAS lidar|&plusmn;?|&plusmn;?|-0.65 0&plusmn;1.1|
+|TLS|&plusmn;?|&plusmn;?|
+|sUAS lidar|0.16&plusmn;?0.08|N/A|
+|sUAS eBee SfM|-0.25&plusmn;0.5|&plusmn;?|
+|Woolpert lidar|&plusmn;?|&plusmn;?|
+
+There was little change in the grass cover between the first and second scans at Kendall. The most significant changes are from differences in point density around the TLS units. The sUAS lidar picked up the grasses, based on its vertical distribution of point heights, but was not dense enough to resolve individual bunch grasses. The sUAS eBee SfM had too low of resolution to pick up on continuous structure in the grass. The final model for the eBee suggests that the surface of the point cloud is somewhere in the intermediate height of the actuall grass, relative to its height registered along areas of bare ground. 
+
+|Santa Rita Woodland|RMSE<sub>z</sub>|RMSE<sub>h</sub>|M3C2 distance|
+|-------------------|----------------|----------------|-------------|
+|TLS|-0.06&plusmn;0.08|0.04&plusmn;0.02|-0.05&plusmn;0.15|
+|Phantom 4 SfM|-0.06&plusmn;0.08|-0.06&plusmn;0.08|-0.06&plusmn;0.08|
+|DJI Osmo Zenmuse x3|-0.05&plusmn;0.36|0.2&plusmn;0.15|
+
+Between the first and second lidar scans there is little change in the vertical cover of grass on the plot. One problem with the terrestrial lidar is that between scans the grasses are waving in the wind, causing multiple hits for tall seed heads (panicles). The Osmo models do not pick up the fine grasses in the SRER transect; however, they do pick up the rugose surface features including cobbles and large rocks.
+
+The SRER Sanborn lidar does not register fine herbaceous grasses (nor was it measured during the same period of time, so a comparison cannot be made).
+
+### Shrubs and cacti (<2 m)
+
+|Kendall Grassland|RMSE<sub>z</sub>|RMSE<sub>h</sub>|M3C2 distance|
+|-----------------|----------------|----------------|-------------|
+|TLS|-0.13&plusmn;0.50|0.20&plusmn;0.22| |
+|sUAS lidar|&plusmn;?|&plusmn;?|-0.65 0&plusmn;1.10|
 |sUAS eBee SfM|&plusmn;?|&plusmn;?|
 |Woolpert lidar|&plusmn;?|&plusmn;?|
 
-|Lucky Hills Shrubland|RMSE<sub>z</sub>|RMSE<sub>h</sub>|
-|---------------------|----------------|----------------|
+|Lucky Hills Shrubland|RMSE<sub>z</sub>|RMSE<sub>h</sub>|M3C2 distance|
+|---------------------|----------------|----------------|-------------|
 |TLS|&plusmn;?|&plusmn;?|
 |sUAS lidar|&plusmn;?|&plusmn;?|
 |sUAS eBee SfM|&plusmn;?|&plusmn;?|
 |Woolpert lidar|&plusmn;?|&plusmn;?|
 
-|Santa Rita Woodland|RMSE<sub>z</sub>|RMSE<sub>h</sub>|
-|-------------------|----------------|----------------|
-|TLS|&plusmn;?|&plusmn;?|
-|sUAS Firefly6 SfM|&plusmn;?|&plusmn;?|
-|sUAS Phantom 4 SfM|&plusmn;?|&plusmn;?|
-|Osmo SfM|&plusmn;?|&plusmn;?|
-|Sanborn lidar|&plusmn;?|&plusmn;?|
+|Santa Rita Woodland|RMSE<sub>z</sub>|RMSE<sub>h</sub>|M3C2 distance|
+|-------------------|----------------|----------------|-------------|
+|TLS|-0.03&plusmn;0.03|0.06&plusmn;0.03|-0.05&plusmn;0.15|
+|sUAS Firefly6 SfM|-0.22&plusmn;0.3|0.32&plusmn;0.33|
+|sUAS Phantom 4 SfM|-0.13&plusmn;0.6|0.05&plusmn;0.07|
+|Osmo SfM|-0.1&plusmn;0.13|0.2&plusmn;0.15|
+|Sanborn lidar|-1.3&plusmn;1.6|&plusmn;?|
 
-### Tall (>2 m) woody shrubs
+### Tall woody shrubs and cacti (>2 m)
 
-|Kendall Grassland|RMSE<sub>z</sub>|RMSE<sub>h</sub>|
-|-----------------|----------------|----------------|
+|Kendall Grassland|RMSE<sub>z</sub>|RMSE<sub>h</sub>|M3C2 distance|
+|-----------------|----------------|----------------|-------------|
+|TLS|&plusmn;?|&plusmn;?|-0.05&plusmn;0.15|
+|sUAS lidar|&plusmn;?|&plusmn;?|
+|sUAS eBee SfM|&plusmn;?|&plusmn;?|
+|Woolpert lidar|&plusmn;?|&plusmn;?|
+
+|Lucky Hills Shrubland|RMSE<sub>z</sub>|RMSE<sub>h</sub>|M3C2 distance|
+|---------------------|----------------|----------------|-------------|
 |TLS|&plusmn;?|&plusmn;?|
 |sUAS lidar|&plusmn;?|&plusmn;?|
 |sUAS eBee SfM|&plusmn;?|&plusmn;?|
 |Woolpert lidar|&plusmn;?|&plusmn;?|
 
-|Lucky Hills Shrubland|RMSE<sub>z</sub>|RMSE<sub>h</sub>|
-|---------------------|----------------|----------------|
-|TLS|&plusmn;?|&plusmn;?|
-|sUAS lidar|&plusmn;?|&plusmn;?|
-|sUAS eBee SfM|&plusmn;?|&plusmn;?|
-|Woolpert lidar|&plusmn;?|&plusmn;?|
+|Santa Rita Woodland|RMSE<sub>z</sub>|RMSE<sub>h</sub>|M3C2 distance|
+|-------------------|----------------|----------------|-------------|
+|TLS|0.01&plusmn;0.02|0.01&plusmn;0.02|0.01&plusmn;0.02|
+|sUAS Firefly6 SfM|-0.25&plusmn;0.32|&plusmn;?|
+|sUAS Phantom 4 SfM|-0.3&plusmn;0.6|-0.03&plusmn;0.05|-0.03&plusmn;0.05|
+|Sanborn lidar|-0.25&plusmn;0.15|0.1&plusmn;0.25| 
 
-|Santa Rita Woodland|RMSE<sub>z</sub>|RMSE<sub>h</sub>|
-|-------------------|----------------|----------------|
-|TLS|&plusmn;?|&plusmn;?|
-|sUAS Firefly6 SfM|&plusmn;?|&plusmn;?|
-|sUAS Phantom 4 SfM|&plusmn;?|&plusmn;?|
-|Osmo SfM|&plusmn;?|&plusmn;?|
-|Sanborn lidar|&plusmn;?|&plusmn;?| 
+The DJI Osmo Zenmuse x3/x5 was not used for measuring tall trees in the UA-C transect
+The Osmo was used to generate 
