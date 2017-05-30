@@ -1,6 +1,6 @@
-# Instrument uncertainty
+# Instrument measurement uncertainty
 
-Instrument uncertainty is defined as the absolute precision of the equipment in use. For example, the divergence of the laser beam from the lidar instruments establishes the minimum pulse diameter at a given distance from the instrument.
+Instrument measurement uncertainty, defined as the absolute precision of the equipment in use. For example, the divergence of the laser beam from the lidar instruments establishes the minimum pulse diameter at a given distance from the instrument.
 
 |Instrument|Mapping unit size|Source|
 |----------|-----------------|------|
@@ -18,11 +18,11 @@ The terrestrial lidar (~3-6 mm) is the most precise piece of equipment, while th
  
 For the SfM point cloud reconstructions the nominal pixel size is the minimum spatial extent resolvable by the SfM algorithm.
 
-# Measurement uncertainty
+# Location measurement uncertainty
 
-Measurement uncertainty is defined as the accuracy of the equipment. For example, the absolute position of the GNSS onboard the manned aerial lidar or sUAS lidar only has one or a few measurements from the same position and is only resolvable to within a meter in XYZ space, while the Trimble R10 RTK-GPS uses thousands of measurements from a static point to improve its positional accuracy, and the Trimble S6 Robotic total station uses high resolution angular precision. 
+Location measurement uncertainty is defined as the accuracy of determining a location based on the survey equipment or GNSS. For example, the absolute position of the GNSS + IMU on board the aircraft flying manned aerial lidar and sUAS lidar only have one or a few measurements from the same position and is only resolvable to within a meter in XYZ space, while the Trimble R10 RTK-GPS uses thousands of measurements from a static point to improve its positional accuracy, and the Trimble S6 Robotic total station uses high resolution angular precision. 
 
-The values provided below are mostly from the vendor reports which used known surfaces (e.g. runways) and ground control surveys to establish uncertainty. In the case of the sUAS Velodyne 32, [Sankey et. al. (2017)](http://onlinelibrary.wiley.com/doi/10.1002/rse2.44/full) reported the RMSE for the instrument over WGEW.
+The values provided below are gleaned from the vendor reports, which used known surfaces (e.g. runways), USGS benchmarks, and survey points to establish their uncertainty. In the case of the sUAS Velodyne 32, [Sankey et. al. (2017)](http://onlinelibrary.wiley.com/doi/10.1002/rse2.44/full) reported the RMSE for the instrument over WGEW.
 
 |Instrument|Nominal Accuracy|Source|
 |----------|--------------------|------|
@@ -31,9 +31,11 @@ The values provided below are mostly from the vendor reports which used known su
 |Velodyne 32|89 cm (z), 55 cm (xy)|Velodyne Spec|
 |Riegl VZ-400|1 cm|Trimble R10 Spec|
 |Sensefly eBee MultiSPEC|100 cm (z), 150 cm (h)|estimated|
-|DJI Phantom 4|1 cm|measured|
-|FireFLY6 Sony a6000|1 cm|measured|
-|Handheld Sony a6000|1-5 mm|measured|
-|DJI Osmo Zenmuse x3/x5|1-5 mm|measured|
+|DJI Phantom 4|1-10 cm|estimated|
+|FireFLY6 Sony a6000|1-15 cm|estimated|
+|Handheld Sony a6000|1-15 mm|estimated|
+|DJI Osmo Zenmuse x3/x5|1-5 mm|estimated|
 
 # Error
+
+
