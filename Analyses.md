@@ -119,7 +119,7 @@ These RMSE<sub>z</sub> values represent vertical differences  final estimates of
 |Kendall Grassland|RMSE<sub>z</sub> m|RMSE<sub>h</sub> m|M3C2 distance|
 |-----------------|------------------|------------------|-------------|
 |TLS|0.01&plusmn;0.02|0.01&plusmn;0.02|0.01&plusmn;0.02| 
-|sUAS lidar|NA|
+|sUAS lidar|0.05&plusmn;0.1|0.35&plusmn;0.5|0.03&plusmn;0.15|
 |sUAS eBee SfM|0.05&plusmn;1.51|0.08plusmn;0.1|0.35|
 |Woolpert lidar|-0.06&plusmn;0.1|0.13&plusmn;0.1|0.02&plusmn;0.05|
 
@@ -142,10 +142,10 @@ These RMSE<sub>z</sub> values represent vertical differences  final estimates of
 
 |Kendall Grassland|RMSE<sub>z</sub>|RMSE<sub>h</sub>|M3C2 distance|
 |-----------------|----------------|----------------|-------------|
-|TLS|&plusmn;?|&plusmn;?|
-|sUAS lidar|0.36&plusmn;0.33|0.23&plusmn;0.31|0.31&plusmn;0.11|
-|sUAS eBee SfM|-0.25&plusmn;0.5|&plusmn;?|
-|Woolpert lidar|&plusmn;?|&plusmn;?|
+|TLS|0.05&plusmn;0.10|0.03&plusmn;0.04|0.02&plusmn;0.10|
+|sUAS lidar|0.36&plusmn;0.33|0.23&plusmn;0.31|0.03&plusmn;0.41|
+|sUAS eBee SfM|-0.25&plusmn;0.50|-0.23&plusmn;0.34|
+|Woolpert lidar|-0.44&plusmn;0.60|NA|-0.34&plusmn;0.45|
 
 There was little change in the grass cover between the first and second scans at Kendall. The most significant changes are from differences in point density around the TLS units. The sUAS lidar picked up the grasses, based on its vertical distribution of point heights, but was not dense enough to resolve individual bunch grasses. The sUAS eBee SfM had too low of resolution to pick up on continuous structure in the grass. The final model for the eBee suggests that the surface of the point cloud is somewhere in the intermediate height of the actuall grass, relative to its height registered along areas of bare ground. 
 
@@ -181,7 +181,7 @@ The SRER Sanborn lidar does not register fine herbaceous grasses (nor was it mea
 |sUAS Firefly6 SfM|-0.22&plusmn;0.3|0.32&plusmn;0.33|
 |sUAS Phantom 4 SfM|-0.13&plusmn;0.6|0.05&plusmn;0.07|
 |Osmo SfM|-0.1&plusmn;0.13|0.2&plusmn;0.15|
-|Sanborn lidar|-1.3&plusmn;1.6|&plusmn;?|
+|Sanborn lidar|-1.3&plusmn;1.6|0.14&plusmn;0.10|
 
 ### Tall woody shrubs and cacti (>2 m)
 
