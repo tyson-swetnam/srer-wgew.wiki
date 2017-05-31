@@ -111,27 +111,27 @@ In this section I compare the differences in measured values of different types 
 
 In the following tables I present the results from comparing terrestrial lidar scans from the Reigl VZ-400 to (1) itself if there were at least two scans at the site over consecutive dates (as was the case in Kendall Grassland and Santa Rita UA-C); (2) ServiceDrone Velodyne lidar at WGEW; (3) the manned aerial lidar (Woolpert and Sanborn) at both WGEW and SRER; (4) the eBee SFM at WGEW; (5) DJI Phantom 4 SfM, (6) FireFLY6 SfM, and (7) DJI Osmo SfM at SRER.
 
-These values represent final estimates of difference after fine alignment of the clouds. The WGEW Woolpert manned aerial lidar, sUAS lidar, and eBee SfM point clouds all required 3-point picking and fine alignment to match with the terrestrial lidar prior to calculating height distances and M3C2. The SRER Sanborn manned lidar aligned well with the terrestrial lidar, and the Phantom 4 SfM used the same GCPs as the terrestrial lidar. The FireFLY6 SfM and DJI Osmo Zenmuse SfM both used 3-point picking and fine alignment with scale changes to align to the aerial lidar, terrestrial lidar, or Phantom 4 SfM.
+These RMSE<sub>z</sub> values represent vertical differences  final estimates of difference after fine alignment of the clouds. The WGEW Woolpert manned aerial lidar, sUAS lidar, and eBee SfM point clouds all required 3-point picking and fine alignment to match with the terrestrial lidar prior to calculating height distances and M3C2. The SRER Sanborn manned lidar aligned well with the terrestrial lidar, and the Phantom 4 SfM used the same GCPs as the terrestrial lidar. The FireFLY6 SfM and DJI Osmo Zenmuse SfM both used 3-point picking and fine alignment with scale changes to align to the aerial lidar, terrestrial lidar, or Phantom 4 SfM.
 
 ### Bare Earth
 
 #### Height (z), Horizontal (xy), and M3C2 distance
 |Kendall Grassland|RMSE<sub>z</sub> m|RMSE<sub>h</sub> m|M3C2 distance|
 |-----------------|------------------|------------------|-------------|
-|TLS|0.01&plusmn;0.01|0.01&plusmn;0.01| | 
-|sUAS lidar|&plusmn;?|&plusmn;?| |
-|sUAS eBee SfM|0.05&plusmn;1.51|&plusmn;?| |
-|Woolpert lidar|-0.06&plusmn;0.1|&plusmn;?| |
+|TLS|0.01&plusmn;0.02|0.01&plusmn;0.02|0.01&plusmn;0.02| 
+|sUAS lidar|NA|
+|sUAS eBee SfM|0.05&plusmn;1.51|0.08plusmn;0.1|0.35|
+|Woolpert lidar|-0.06&plusmn;0.1|0.13&plusmn;0.1|0.02&plusmn;0.05|
 
 |Lucky Hills Shrubland|RMSE<sub>z</sub> m|RMSE<sub>h</sub> m|M3C2 distance|
 |---------------------|------------------|------------------|-------------|
-|sUAS lidar|&plusmn;?|&plusmn;?| |
+|sUAS lidar|0.01&plusmn;0.02|0.01&plusmn;0.02|0.01&plusmn;0.02|
 |sUAS eBee SfM|&plusmn;?|&plusmn;?| |
 |Woolpert lidar|&plusmn;?|&plusmn;?| |
 
 |Santa Rita Woodland|RMSE<sub>z</sub> m|RMSE<sub>h</sub> m|M3C2 distance|
 |-------------------|------------------|------------------|-------------|
-|TLS|0.01&plusmn;0.02|0.01&plusmn;0.02|
+|TLS|0.01&plusmn;0.02|0.01&plusmn;0.02|0.01&plusmn;0.02|
 |sUAS Firefly6 SfM|0.12&plusmn;?|&plusmn;?|
 |sUAS Phantom 4 SfM|0.1&plusmn;0.02|0.05&plusmn;0.05|0.88&plusmn;0.1|
 |Osmo SfM|0.05&plusmn;0.12|0.22&plusmn;0.14|0.15&plusmn;0.13|
@@ -143,7 +143,7 @@ These values represent final estimates of difference after fine alignment of the
 |Kendall Grassland|RMSE<sub>z</sub>|RMSE<sub>h</sub>|M3C2 distance|
 |-----------------|----------------|----------------|-------------|
 |TLS|&plusmn;?|&plusmn;?|
-|sUAS lidar|0.16&plusmn;?0.08|N/A|
+|sUAS lidar|0.36&plusmn;0.33|0.23&plusmn;0.31|0.31&plusmn;0.11|
 |sUAS eBee SfM|-0.25&plusmn;0.5|&plusmn;?|
 |Woolpert lidar|&plusmn;?|&plusmn;?|
 
@@ -190,7 +190,7 @@ The SRER Sanborn lidar does not register fine herbaceous grasses (nor was it mea
 |TLS|&plusmn;?|&plusmn;?|-0.05&plusmn;0.15|
 |sUAS lidar|&plusmn;?|&plusmn;?|
 |sUAS eBee SfM|&plusmn;?|&plusmn;?|
-|Woolpert lidar|&plusmn;?|&plusmn;?|
+|Woolpert lidar|-0.21&plusmn;0.4|0.55&plusmn;0.34|
 
 |Lucky Hills Shrubland|RMSE<sub>z</sub>|RMSE<sub>h</sub>|M3C2 distance|
 |---------------------|----------------|----------------|-------------|
