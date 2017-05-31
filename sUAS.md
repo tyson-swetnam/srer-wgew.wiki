@@ -2,6 +2,19 @@
 
 DJI Phantom 3 Professional and Phantom 4 quad copters were flown on the SRER plots. Each electric motor quadcopter weighs ~1.5 kg. The Phantoms were equipped with near identical cameras: 12.4 MP Sony EXMOR 1/2.3” (4000×3000 pixels) and a 20 mm (35 mm format equivalent ) f/2.8 focus lens set at ∞. Field of view was 94° with 4 mm focal length. Average jpeg image size was 5.2 mb. The sensor has a rolling shutter read out 0.0033 seconds. Remote control and live video feed frequency 2.4 GHz. 
 
+## DJI Phantom 3/4
+
+|Parameters|scalars|
+|----------|-------|
+|Forward lap|75 %|
+|Side lap|80 %|
+|Speed| 4-5 m/s|
+|Oblique angle|30-43%|
+|Mission times| 7-10 minutes |
+|Missions per plot|5|
+|Flight time per plot|15-20|
+|Battery reserve|20-25|
+
 Missions were programmed with an auto pilot app: Altizure v. 3.0 for Ipad (www.altizure.com), on a Apple Ipad Mini 3 tablet. Each plot flew 5 autonomous missions using Altizure mission planning app. The sUAS flew 20-25 m above ground level at 4-5 m/second ground speed
 yielding spatial resolution of 8-10 mm and image footprints of 31 m x 23 m.
 * First mission were all nadir images. The aircraft makes imaging passes flying right and left, perpendicular to the front of the aircraft. 75%-80% forward and side overlap. Constant heading.
