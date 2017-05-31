@@ -25,13 +25,19 @@ yielding spatial resolution of 8-10 mm and image footprints of 31 m x 23 m.
 * Flights were generally 15-20 minutes long until 20-25% battery remaining. Each plot required 3 batteries to complete.
 * Pilot: Jeffrey Gillan, Remote Pilot Certificate with small UAS rating, #3969325
 
+## FireFLY6
+
+The BirdsEyeView FireFLY6 was flown over the SRER starting in March 2016. It carried a Sony a6000 mirrorless DSLR camera with Zeiss lens. 
+
+Missions were programmed with BirdsEyeView AvA MissionPlanner v1.0. 
+
 ## sUAS and Cameras
 
 |sUAS|Camera|Date|RMSE_z [cm]|RMSE_h [cm]|PPSM (p/m^2)|
 |----|------|----|-----------|-----------|------------|
 |[Sensefly eBee Ag](https://www.sensefly.com/drones/ebee.html)|MultiSPEC|10/8/2015|&plusmn;25cm?|&plusmn;50cm?|5-140|
 |[DJI Phantom 3](https://www.dji.com/phantom-3-pro/info)|DJI 1/2.3" 12 M px|8/17/2016|&plusmn;1|&plusmn;2|12,000 - 34,000|
-|[DJI Phantom 4](https://www.dji.com/phantom-4/info)|DJI 1/2.3" 12 M|DJI 1/2.3" 12 M px|8/17/2016|&plusmn;1|&plusmn;2|12,000 - 34,000|
+|[DJI Phantom 4](https://www.dji.com/phantom-4/info)|DJI 1/2.3" 12 M px|8/17/2016|&plusmn;1|&plusmn;2|12,000 - 34,000|
 |[BirdseyeView Firefly6](https://www.birdseyeview.aero/)|Sony a6000 24 M px|3/17/2016|&plusmn;3|&plusmn;8|?|
 
 ## sUAS SfM point clouds
