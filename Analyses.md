@@ -120,7 +120,7 @@ These RMSE<sub>z</sub> values represent vertical differences  final estimates of
 |-----------------|------------------|------------------|-------------|
 |TLS|0.01&plusmn;0.02|0.01&plusmn;0.02|0.01&plusmn;0.02| 
 |sUAS lidar|0.05&plusmn;0.1|0.35&plusmn;0.5|0.03&plusmn;0.15|
-|sUAS eBee SfM|0.05&plusmn;1.51|0.08plusmn;0.1|0.35|
+|sUAS eBee SfM|0.05&plusmn;1.51|0.08&plusmn;0.1|0.35|
 |Woolpert lidar|-0.06&plusmn;0.1|0.13&plusmn;0.1|0.02&plusmn;0.05|
 
 |Lucky Hills Shrubland|RMSE<sub>z</sub> m|RMSE<sub>h</sub> m|M3C2 distance|
@@ -132,7 +132,7 @@ These RMSE<sub>z</sub> values represent vertical differences  final estimates of
 |Santa Rita Woodland|RMSE<sub>z</sub> m|RMSE<sub>h</sub> m|M3C2 distance|
 |-------------------|------------------|------------------|-------------|
 |TLS|0.01&plusmn;0.02|0.01&plusmn;0.02|0.01&plusmn;0.02|
-|sUAS Firefly6 SfM|0.12&plusmn;?|&plusmn;?|
+|sUAS Firefly6 SfM|0.01&plusmn;0.04|0.03&plusmn;0.03|0.01&plusmn;0.04|
 |sUAS Phantom 4 SfM|0.1&plusmn;0.02|0.05&plusmn;0.05|0.88&plusmn;0.1|
 |Osmo SfM|0.05&plusmn;0.12|0.22&plusmn;0.14|0.15&plusmn;0.13|
 |Sanborn lidar|0.08&plusmn;0.1|0.13&plusmn;0.25|0.10&plusmn;0.13|
@@ -202,7 +202,7 @@ The SRER Sanborn lidar does not register fine herbaceous grasses (nor was it mea
 |Santa Rita Woodland|RMSE<sub>z</sub>|RMSE<sub>h</sub>|M3C2 distance|
 |-------------------|----------------|----------------|-------------|
 |TLS|0.01&plusmn;0.02|0.01&plusmn;0.02|0.01&plusmn;0.02|
-|sUAS Firefly6 SfM|-0.25&plusmn;0.32|&plusmn;?|
+|sUAS Firefly6 SfM|-0.25&plusmn;0.32|0.41&plusmn;0.41|
 |sUAS Phantom 4 SfM|-0.3&plusmn;0.6|-0.03&plusmn;0.05|-0.03&plusmn;0.05|
 |Sanborn lidar|-0.25&plusmn;0.15|0.1&plusmn;0.25| 
 
