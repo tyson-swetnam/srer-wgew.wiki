@@ -27,3 +27,9 @@ below 'DocumentRoot /var/www/html' add:
                 Require all granted
         </Directory>
 ```
+
+Restart Apache
+
+```
+sudo apachectl restart
+```
