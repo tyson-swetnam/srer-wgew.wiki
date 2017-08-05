@@ -37,11 +37,17 @@ We used an Intel dual core XEON E5 v3 2630 Supermicro Motherboard Full Tower wor
 
 <img src="https://pods.iplantcollaborative.org/wiki/download/attachments/29001183/20161006_092233.jpg" width="400"><img src="https://pods.iplantcollaborative.org/wiki/download/attachments/29001183/20161006_092223.jpg" width="400">
 
+## Atmosphere Cloud
+
+CyVerse [Atmosphere](http://atmo.cyverse.org) has numerous featured images and variable sized instances for launching virtual machines.
+
+Follow our [EZ installation of popular data science workbench tools](https://cyverse-ez-quickstart.readthedocs-hosted.com/en/latest/) from [CyVerse Learning Center](http://learning.cyverse.org/en/latest/).
+
 ## Jetstream Cloud
 
 [<img src="https://www.tacc.utexas.edu/image/journal/article?img_id=1337469&t=1469547832564" width="400">](https://jetstream-cloud.org/)
 
-The [NSF XSEDE](https://portal.xsede.org/my-xsede#/guest) Jetstream Cloud was used to produce and analyze point clouds. 
+Similar to CyVerse Atmosphere, the [NSF XSEDE](https://portal.xsede.org/my-xsede#/guest) Jetstream Cloud was used to produce and analyze point clouds. 
 
 [Jetstream Quickstart](https://github.com/tyson-swetnam/lidar_sfm_data_fusion/tree/master/jetstream)
 
