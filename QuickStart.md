@@ -22,6 +22,8 @@ A few sentences (50 words or less) describing the ultimate goal of the steps in 
 
 The goal of this tutorial is to get you up and running with the same VM images, softare, and Docker containers as the analyses used in the text.
 
+For additional CyVerse related resources, see [CyVerse Learning Center](http://learning.cyverse.org/en/latest/)
+
 ## Prerequisites 
 
 
