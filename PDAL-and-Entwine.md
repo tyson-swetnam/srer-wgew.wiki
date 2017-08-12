@@ -149,3 +149,7 @@ docker run -it -v ${PWD}:/data connormanning/entwine build -i /data/plot4_all_na
 ```
 docker run -it -v ~/entwine:/entwine -p 8080:8080 connormanning/greyhound
 ```
+
+## Potree
+
+I use the [PotreeConverter](https://github.com/potree/PotreeConverter) to create interactive point clouds of all the data.
