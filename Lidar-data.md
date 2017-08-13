@@ -12,10 +12,10 @@
 |Santa Rita|Leica ALS-50|48-104|0.15|900|~13.5|
 |WGEW|Leica ALS-70|500|0.15|900|~13.5|
 
-|Location|Bare Earth RMSE<sub>z</sub> [cm]|RMSE<sub>h</sub> [cm]|mean PPSM (p/m<sup>2</sup>)|max PPSM|
-|--------|----------------------|-----------|-----------------|--------|
-|Santa Rita|&plusmn;6.4|&plusmn;50|8 - 13|25|
-|WGEW|&plusmn;8|&plusmn;36|8 - 12|34|
+|Location|Fundamental Vertical Accuracy|Bare Earth RMSE<sub>z</sub> [cm]|RMSE<sub>h</sub> [cm]|mean PPSM (p/m<sup>2</sup>)|max PPSM|
+|--------|-----------------------------|-------------------|-----------|-----------------|--------|
+|Santa Rita|13.01|&plusmn;6.6|&plusmn;50|8 - 13|25|
+|WGEW||&plusmn;8|&plusmn;36|8 - 12|34|
 
 |Location|Date|LAS version|Projection|ESPG|
 |--------|----|-----------|----------|----|
