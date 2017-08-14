@@ -38,4 +38,10 @@ The values provided below are gleaned from the vendor reports, which used known 
 
 # Error
 
+Errors of lidar systems are associated with the GPS/INS, distance, and angle
 
+Intensity is assumed to be proportional to object / surface reflectance and beam energy. 
+ 
+[ASPRS Horizontal Accuracy Reporting for lidar](https://www.asprs.org/a/society/committees/standards/Horizontal_Accuracy_Reporting_for_Lidar_Data.pdf)
+
+[Favorskaya and Jain (2017) Handbook on Advances in Remote Sensing and Geographic Information Systems (paywall)](https://link.springer.com/content/pdf/10.1007/978-3-319-52308-8.pdf)
