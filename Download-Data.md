@@ -7,7 +7,7 @@ Data are shared through national, canonical repositories like [OpenTopography.or
 #### Santa Rita Experimental Range
 |Input File(s)|Format|Collection Date|URL|Additional Links|
 |-------------|------|---------------|---|----------------|
-|Sanborn lidar|las / laz| Spring 2011 | Available from [The National Map](https://viewer.nationalmap.gov/basic/)| [ftp file list](https://viewer.nationalmap.gov/basic/)|[CyVerse_DataStore](https://de.cyverse.org/de/?type=data&folder=/iplant/home/shared/srer-wgew/data/srer) |
+|Sanborn lidar|las / laz| Spring 2011 | Available from [The National Map](https://viewer.nationalmap.gov/basic/)| [ftp file list](https://viewer.nationalmap.gov/basic/),[CyVerse_DataStore](https://de.cyverse.org/de/?type=data&folder=/iplant/home/shared/srer-wgew/data/srer) |
 |Phantom 4 | .jpg | August - September 2016|[08/17/2016](https://de.cyverse.org/de/?type=data&folder=/iplant/home/shared/srer-wgew/data/srer/sfm_2016/phantom4/p4_8_17_2016) |
 |Phantom 4 | .las, .laz | August - September 2016 |[08/17/2016](https://de.cyverse.org/de/?type=data&folder=/iplant/home/shared/srer-wgew/data/srer/sfm_2016/phantom4/p4_8_17_2016)|
 |Phantom 3 | .jpg | August - September 2016 | |
