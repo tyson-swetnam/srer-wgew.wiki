@@ -150,6 +150,18 @@ docker run -it -v ${PWD}:/data connormanning/entwine build -i /data/plot4_all_na
 docker run -it -v ~/entwine:/entwine -p 8080:8080 connormanning/greyhound
 ```
 
-## Potree
+## PotreeConverter
 
 I use the [PotreeConverter](https://github.com/potree/PotreeConverter) to create interactive point clouds of all the data.
+
+To generate a point cloud of the big mesquite, I used:
+
+```
+./PotreeConverter --overwrite -p big_mesquite_srer -o ~/potree_test -d 400 --output-format LAS -a RGB -q NICE --edl-enabled --show-skybox --title big_mesquite --description "SfM of mature mesquite on the Santa Rita Experimental Range, Arizona. June 2016 (~205 million points)" --source  ~/mesquite_ultra_mild_cleaned.las
+```
+
+To generate the Walnut Gulch Experimental Watershed with NAIP imagery, I used:
+
+```
+./PotreeConverter --overwrite -p wgew_2015 -o ~/potree_test -d 400 --output-format LAS -a RGB -q NICE --edl-enabled --show-skybox --title wgew_2015 --description "Walnut Gulch Experimental Watershed 2015 aerial lidar with NAIP (~2 billion points)" --source ~/gdrive/wgew/laz
+```
