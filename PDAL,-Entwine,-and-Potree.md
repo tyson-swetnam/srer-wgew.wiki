@@ -165,3 +165,38 @@ To generate the Walnut Gulch Experimental Watershed with NAIP imagery, I used:
 ```
 ./PotreeConverter --overwrite -p wgew_2015 -o ~/potree_test -d 400 --output-format LAS -a RGB -q NICE --edl-enabled --show-skybox --title wgew_2015 --description "Walnut Gulch Experimental Watershed 2015 aerial lidar with NAIP (~2 billion points)" --source ~/gdrive/wgew/laz
 ```
+Instructions for Setting up a linux VM to host Potree
+
+[Setting up Apache on Linux](https://developer.mozilla.org/en-US/docs/Learn/Common_questions/Set_up_a_basic_working_environment)
+
+```
+sudo apt-get update
+sudo apt-get install apache2
+```
+
+open `/etc/apache2/sites-available/000-default.conf` and edit the line 'DocumentRoot /var/www/html' to read ' DocumentRoot /home/username/htdocs'
+
+```
+sudo nano /etc/apache2/sites-available/000-default.conf
+```
+
+below 'DocumentRoot /var/www/html' add:
+
+```
+<Directory />
+                Options FollowSymLinks
+                AllowOverride None
+                Require all denied
+        </Directory>
+        <Directory /home/USERNAME/htdocs/>
+                Options Indexes FollowSymLinks MultiViews
+                AllowOverride None
+                Require all granted
+        </Directory>
+```
+
+Restart Apache
+
+```
+sudo apachectl restart
+```
