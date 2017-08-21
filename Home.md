@@ -3,6 +3,10 @@
 
 This repository contains quickstart tutorials, links to data and metadata, and object oriented code used in [Swetnam et al. (2018)]() in Frontiers in Plant Science: Optical approaches to remote sensing special issue.
 
+The objective of this wiki is to demonstrate by short tutorials and examples how to collect 3D remotely sensed data for dryland ecosystems from both sUAS, terrestrial (hand-held and tripod), and manned aircraft lidar and SfM, and how to fuse those data together to create usable data.
+
+Expected benefits of these data include high resolution, high temporal frequency monitoring of terrestrial ecosystems, and methods for cross-scale fusion to lower spatial resolution data with broader spatial extents, e.g. the [NEON Airborne Observation Platform (AOP)](http://www.neonscience.org/data-collection/airborne-remote-sensing) manned aircraft lidar, hyperspectral, and rgb camera data.
+
 # Hardware
 
 ## Small Unmanned Aerial Systems (sUAS)
