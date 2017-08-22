@@ -16,10 +16,12 @@ CyVerse Atmosphere and XSEDE Jetstream virtual machines which are useful for wor
 
 3. Opensource software like [web-OpenDroneMap](https://github.com/OpenDroneMap/WebODM) can be pre-started on one or multiple VMs (master + workers), allowing users to remotely upload data directly and run multiple jobs at one time.
 
+Analysis of NEON data with [DataCarpentry techniques](http://www.datacarpentry.org/) in RStudio and Jupyter are one example of first stage analyses which can be augmented with high resolution sUAS data. For example, a user could spin up a new VM, [install all of the necessary GIS dependencies and r-packages](https://github.com/tyson-swetnam/atmo_install_scripts), and then use NEON's [Data API](http://data.neonscience.org/data-api) to move data from a specific location at a specific range of dates onto the VM. 
+
 ## Leveraging Google and Amazon
 
-The same tools hosted (for free) by CyVerse and XSEDE can be purchased or used under academic campus licensed agreements.
+Data Storage and analysis platforms, which are hosted by CyVerse and XSEDE, can also be purchased or used under academic campus licensing agreements.
 
-Users can upload their data to S3 or Google's Drive platform, and connect these to Jetstream, Atmosphere, or Amazon AWS / Microsoft Azure cloud services running similar Linux configuration VMs.
+Users can also choose to upload their data to [S3](https://aws.amazon.com/s3) or [Google's Drive](https://edu.google.com/products/productivity-tools/) platform, and connect these to Jetstream, Atmosphere, [Amazon AWS](https://aws.amazon.com/education/) / [Microsoft Azure](https://azure.microsoft.com/en-us/community/education/) cloud services running similar Linux configuration VMs.
 
-Google Drive can be [FUSE](https://github.com/astrada/google-drive-ocamlfuse) mounted, or use a large file transfer protocol like [odeke-em/drive](https://github.com/odeke-em/drive).
+Google Drive can be [FUSE](https://github.com/astrada/google-drive-ocamlfuse) mounted, or use a large file transfer protocol like [odeke-em/drive](https://github.com/odeke-em/drive) to move data onto the VMs.
