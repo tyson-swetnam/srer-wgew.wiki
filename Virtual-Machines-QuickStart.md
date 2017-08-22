@@ -20,12 +20,11 @@ Avoid covering upstream and downstream steps that are not explicitly and necessa
 A few sentences (50 words or less) describing the ultimate goal of the steps in this tutorial
 --->
 
-The goal of this tutorial is to get you up and running with the same VM images, softare, and Docker containers as the analyses used in the text.
+The goal of this tutorial is to get you up and running with [Atmosphere](https://atmo.cyverse.org/application/images) and [Jetstream](https://use.jetstream-cloud.org/application) virtual machines (VMs), with analysis software running natively or in Docker containers.
 
-For additional CyVerse related resources, see [CyVerse Learning Center](http://learning.cyverse.org/en/latest/)
+For additional CyVerse virtual machine related resources, see [CyVerse Learning Center](http://learning.cyverse.org/en/latest/)
 
 ## Prerequisites 
-
 
 ### Downloads, access, and services
 
@@ -74,7 +73,7 @@ These steps allow you to:
 Short description and links to any reading materials
 --->
 
-**Search for an answer:** [CyVerse Learning Center](http://www.cyverse.org/learning-center) or [Wiki](https://wiki.cyverse.org/wiki/dashboard.action)
+**Search for an answer:** [CyVerse Learning Center](http://learning.cyverse.org/en/latest/) or [Wiki](https://wiki.cyverse.org/wiki/dashboard.action)
 **Post your question to the user forum:** [Ask CyVerse](http://ask.iplantcollaborative.org/questions/)
 
 ### Fix or improve this tutorial 
