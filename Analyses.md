@@ -109,7 +109,7 @@ In this section I compare the differences in measured values of different types 
 |Aerial manned lidar||||Kendall, Lucky Hills|Santa Rita|Santa Rita|Santa Rita|
 
 
-In the following tables I present the results from comparing terrestrial lidar scans from the Reigl VZ-400 to (1) itself if there were at least two scans at the site over consecutive dates (as was the case in Kendall Grassland and Santa Rita UA-C); (2) ServiceDrone Velodyne lidar at WGEW; (3) the manned aerial lidar (Woolpert and Sanborn) at both WGEW and SRER; (4) the eBee SFM at WGEW; (5) DJI Phantom 4 SfM, (6) FireFLY6 SfM, and (7) DJI Osmo SfM at SRER.
+In the following tables we present results from the Reigl VZ-400 to (1) itself if there were at least two scans at the site over consecutive dates (as was the case in Kendall Grassland and Santa Rita UA-C), demonstrating model-to-model reproducability; (2) the ServiceDrone Velodyne lidar at WGEW; (3) the manned aerial lidar (Woolpert and Sanborn) at both WGEW and SRER; (4) the eBee SFM at WGEW; (5) DJI Phantom 4 SfM, (6) FireFLY6 SfM, and (7) DJI Osmo SfM at SRER.
 
 These RMSE<sub>z</sub> values represent vertical differences  final estimates of difference after fine alignment of the clouds. The WGEW Woolpert manned aerial lidar, sUAS lidar, and eBee SfM point clouds all required 3-point picking and fine alignment to match with the terrestrial lidar prior to calculating height distances and M3C2. The SRER Sanborn manned lidar aligned well with the terrestrial lidar, and the Phantom 4 SfM used the same GCPs as the terrestrial lidar. The FireFLY6 SfM and DJI Osmo Zenmuse SfM both used 3-point picking and fine alignment with scale changes to align to the aerial lidar, terrestrial lidar, or Phantom 4 SfM.
 
