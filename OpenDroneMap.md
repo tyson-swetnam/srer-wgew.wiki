@@ -1,0 +1,3 @@
+On Atmosphere or Jetstream you can deploy [OpenDroneMap (ODM)](http://opendronemap.org/) as either [webODM](https://github.com/OpenDroneMap/WebODM) or [nodeODM](https://github.com/OpenDroneMap/node-OpenDroneMap).
+
+WebODM requires Python and `pip`, [Docker](https://store.docker.com/editions/community/docker-ce-server-ubuntu) and [Docker-Compose](https://docs.docker.com/compose/), which can be installed using the CyVerse [`ez` deployment](https://cyverse-ez-quickstart.readthedocs-hosted.com/en/latest/index.html), or [by hand](https://github.com/tyson-swetnam/srer-wgew/blob/master/sfm/web_odm.md).
