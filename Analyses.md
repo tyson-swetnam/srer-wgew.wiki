@@ -1,6 +1,6 @@
 ## Point Cloud Density 
 
-We calculated point cloud densities within the AOI for the study area. For the terrestrial lidar we calculated these values in the area immediately around the scan locations; for areas further away the point density drops off toward zero.
+We calculated point cloud densities within the study area AOIs with CloudCompare and PDAL. For the terrestrial lidar we calculated these values in the area immediately around the scan locations; for areas further away the point density drops off toward zero.
 
 * Load the point cloud
 * Select Tools > Other > Density
@@ -11,7 +11,7 @@ We calculated point cloud densities within the AOI for the study area. For the t
 |radius|0.5642|
 |Output|Surface Density|
 
-This will calculate the density of the surface area equivalent to 1 m<sup>2</sup>. 
+The `radius = 0.5642` calculates point density equivalent to 1 m<sup>2</sup>. 
 
 To view the histogram: Edit > Scalar Fields > Show Histogram
 
