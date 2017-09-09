@@ -9,7 +9,7 @@ Expected benefits of these data include high resolution, high temporal frequency
 
 # Hardware
 
-<img src="https://github.com/tyson-swetnam/img/sensors.jpg" width="800">
+[![Sensors](srer-wgew/img/sensors.jpg)](https://www.lucidchart.com/documents/view/8059f589-cb09-4e19-9958-f9e404b4c635/0 "Sensors")
 
 ## Small Unmanned Aerial Systems (sUAS)
 
