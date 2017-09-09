@@ -7,7 +7,7 @@ The objective of this wiki is to demonstrate by short tutorials and examples how
 
 Expected benefits of these data include high resolution, high temporal frequency monitoring of terrestrial ecosystems, and methods for cross-scale fusion to lower spatial resolution data with broader spatial extents, e.g. the [NEON Airborne Observation Platform (AOP)](http://www.neonscience.org/data-collection/airborne-remote-sensing) manned aircraft lidar, hyperspectral, and rgb camera data.
 
-[![Sensors](https://github.copm/tyson-swetnam/srer-wgew/img/sensors.jpg)](https://www.lucidchart.com/documents/view/8059f589-cb09-4e19-9958-f9e404b4c635/0 "Sensors")
+[![Sensors](https://github.com/tyson-swetnam/srer-wgew/blob/master/img/sensors.jpg)](https://www.lucidchart.com/documents/view/8059f589-cb09-4e19-9958-f9e404b4c635/0 "Sensors")
 
 # Hardware
 
