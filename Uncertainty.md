@@ -1,6 +1,10 @@
 # Instrument measurement uncertainty
 
-Instrument measurement uncertainty, defined as the absolute precision of the equipment in use. For example, the divergence of the laser beam from the lidar instruments establishes the minimum pulse diameter at a given distance from the instrument.
+[Uncertainty of Measurements](http://www.webassign.net/question_assets/unccolphysmechl1/measurements/manual.html)
+
+Instrument measurement uncertainty, defined as the absolute precision of the equipment in use. 
+
+For example, the divergence of the laser beam from the lidar instruments establishes the minimum pulse diameter at a given distance from the instrument.
 
 |Instrument|Mapping unit size|Source|
 |----------|-----------------|------|
@@ -38,7 +42,7 @@ The values provided below are gleaned from the vendor reports, which used known 
 
 # Error
 
-Errors of lidar systems are associated with the GPS/INS, distance, and angle
+Errors of lidar systems are associated with the GPS/INS, distance, and angle.
 
 Intensity is assumed to be proportional to object / surface reflectance and beam energy. 
  
