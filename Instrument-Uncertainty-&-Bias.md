@@ -52,3 +52,4 @@ Intensity is assumed to be proportional to object / surface reflectance and beam
 
 # Bias
 
+Because of error in the GNSS we found that the aerial lidar data and the sUAS SfM point clouds had inherent bias. These biases were corrected by using CloudCompare's 3-point-picking tool.
