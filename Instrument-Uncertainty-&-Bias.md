@@ -1,8 +1,8 @@
-# Instrument measurement uncertainty
+# Measurement Uncertainty
 
 [Uncertainty of Measurements](http://www.webassign.net/question_assets/unccolphysmechl1/measurements/manual.html)
 
-Instrument measurement uncertainty, defined as the absolute precision of the equipment in use. 
+Instrument measurement uncertainty, defined by the absolute precision of the equipment in use. 
 
 For example, the divergence of the laser beam from the lidar instruments establishes the minimum pulse diameter at a given distance from the instrument.
 
@@ -22,9 +22,9 @@ The terrestrial lidar (~3-6 mm) is the most precise piece of equipment, while th
  
 For the SfM point cloud reconstructions the nominal pixel size is the minimum spatial extent resolvable by the SfM algorithm.
 
-# Location measurement uncertainty
+# Location Uncertainty
 
-Location measurement uncertainty is defined as the accuracy of determining a location based on the survey equipment or GNSS. For example, the absolute position of the GNSS + IMU on board the aircraft flying manned aerial lidar and sUAS lidar only have one or a few measurements from the same position and is only resolvable to within a meter in XYZ space, while the Trimble R10 RTK-GPS uses thousands of measurements from a static point to improve its positional accuracy, and the Trimble S6 Robotic total station uses high resolution angular precision. 
+Location uncertainty is defined as the accuracy of determining a location based on the survey equipment or GNSS. For example, the absolute position of the GNSS + IMU on board the aircraft flying manned aerial lidar and sUAS lidar only have one or a few measurements from the same position and is only resolvable to within a meter in XYZ space, while the Trimble R10 RTK-GPS uses thousands of measurements from a static point to improve its positional accuracy, and the Trimble S6 Robotic total station uses high resolution angular precision. 
 
 The values provided below are gleaned from the vendor reports, which used known surfaces (e.g. runways), USGS benchmarks, and survey points to establish their uncertainty. In the case of the sUAS Velodyne 32, [Sankey et. al. (2017)](http://onlinelibrary.wiley.com/doi/10.1002/rse2.44/full) reported the RMSE for the instrument over WGEW.
 
