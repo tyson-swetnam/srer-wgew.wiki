@@ -47,4 +47,6 @@ I use `%03d` to add the number of images, here I am trying to keep my images und
 
 I want to add the camera information from the DJI Osmo X3 or X5, and Sony a6000 back into the exported .jpgs created by FFmpeg.
 
+One option is to use [ExifTool](https://www.sno.phy.queensu.ca/~phil/exiftool/)by Phil Harvey.
+
  
