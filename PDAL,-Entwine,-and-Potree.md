@@ -6,7 +6,7 @@ My data are housed on the CyVerse DataStore. Collections can be fairly large (50
 cd /vol_d/
 mkdir lidar
 cd lidar
-iget -KPQbrv /iplant/home/tyson_swetnam/pima_county_lidar/2015
+iget -KPQbrv /iplant/home/shared/srer-wgew/data/srer/lidar_2011
 ```
 
 These particular lidar data are in sub-folders based on their Township & Range Section IDs. To move them into a single directory, so I used:
@@ -19,6 +19,7 @@ Once the data are moved, I can take a look at them using [LAStools via Docker](h
 
 ```
 ls
+docker pull pointscene/lastools
 docker run -v /${PWD}:/data pointscene/docker-lastools lasinfo /data/<filename>.las
 ```
 
