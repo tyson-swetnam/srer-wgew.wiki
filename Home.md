@@ -1,7 +1,7 @@
 ![](https://pods.iplantcollaborative.org/wiki/download/attachments/21139012/20151008_121521.jpg)
 # Background
 
-This repository contains quickstart tutorials, links to data and metadata, and object oriented code used in [Swetnam et al. (2018)](http://onlinelibrary.wiley.com/doi/10.1002/rse2.44/full) in Frontiers in Plant Science: Optical approaches to remote sensing special issue.
+This repository contains quickstart tutorials, links to data and metadata, and object oriented code used in [Swetnam et al. (2018)](https://www.frontiersin.org/articles/10.3389/fpls.2017.02144/full) in Frontiers in Plant Science: Optical approaches to remote sensing special issue.
 
 The objective of this wiki is to demonstrate by short tutorials and examples how to collect 3D remotely sensed data for dryland ecosystems from both sUAS, terrestrial (hand-held and tripod), and manned aircraft lidar and SfM, and how to fuse those data together to create usable data.
 
