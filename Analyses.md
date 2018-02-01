@@ -207,4 +207,4 @@ The SRER Sanborn lidar does not register fine herbaceous grasses (nor was it mea
 |Sanborn lidar|-0.25&plusmn;0.15|0.1&plusmn;0.25| 
 
 The DJI Osmo Zenmuse x3/x5 was not used for measuring tall trees in the UA-C transect
-The Osmo was used to generate 
+The Osmo was used to generate local scale models of the grazing transects used in [Gillan et al. (2017)](http://www.tucson.ars.ag.gov/rise/Posters/GillanPoster.pdf)
